@@ -1,0 +1,1185 @@
+SITE MAP TREE: ERPNext + Frappe HR + ERPNext Industry
+============================================================
+
+ERPNext Documentation  (751 unique pages)
+https://docs.frappe.io/erpnext
+├── Introduction
+│   ├── Introduction  →  https://docs.frappe.io/erpnext/introduction
+│   ├── Why should businesses use an ERP?  →  https://docs.frappe.io/erpnext/why-ERP
+│   ├── Do I Need ERPNext?  →  https://docs.frappe.io/erpnext/do-i-need-an-erp
+│   ├── Open Source  →  https://docs.frappe.io/erpnext/open-source
+│   ├── The Project Champion  →  https://docs.frappe.io/erpnext/the-champion
+│   ├── Concepts and Terms  →  https://docs.frappe.io/erpnext/concepts-and-terms
+│   └── Getting Started with ERPNext  →  https://docs.frappe.io/erpnext/getting-started-with-erpnext
+├── Setup
+│   ├── Setting Up  →  https://docs.frappe.io/erpnext/setting-up
+│   ├── Company  →  https://docs.frappe.io/erpnext/company-setup
+│   ├── Country  →  https://docs.frappe.io/erpnext/country
+│   ├── Awesomebar Global Search  →  https://docs.frappe.io/erpnext/awesomebar-global-search
+│   └── Core Settings
+│       ├── Module Settings  →  https://docs.frappe.io/erpnext/module-settings
+│       ├── System Settings  →  https://docs.frappe.io/erpnext/system-settings
+│       ├── Global Defaults/ERPNext Settings  →  https://docs.frappe.io/erpnext/global-defaults
+│       ├── Session Defaults  →  https://docs.frappe.io/erpnext/session-defaults
+│       ├── Domain Settings  →  https://docs.frappe.io/erpnext/domain-settings
+│       ├── Set Language  →  https://docs.frappe.io/erpnext/set-language
+│       ├── Set Precision  →  https://docs.frappe.io/erpnext/set-precision
+│       └── Show or Hide Modules  →  https://docs.frappe.io/erpnext/show-hide-modules
+├── Data Management
+│   ├── Introduction  →  https://docs.frappe.io/erpnext/data-management/introduction
+│   ├── Import
+│   │   ├── Data Import  →  https://docs.frappe.io/erpnext/data-import
+│   │   └── Chart Of Accounts Importer  →  https://docs.frappe.io/erpnext/chart-of-accounts-importer
+│   ├── Export
+│   │   ├── Data Export  →  https://docs.frappe.io/erpnext/data-export
+│   │   └── Downloading Backups  →  https://docs.frappe.io/erpnext/download-backup
+│   ├── Bulk Operations
+│   │   ├── Bulk Update  →  https://docs.frappe.io/erpnext/bulk-update
+│   │   ├── Bulk Rename  →  https://docs.frappe.io/erpnext/bulk-rename
+│   │   ├── Delete Company Transactions  →  https://docs.frappe.io/erpnext/delete_company_transactions
+│   │   └── Overwrite Data  →  https://docs.frappe.io/erpnext/bulk-overwrite
+│   ├── Personal Data
+│   │   ├── Personal Data Download  →  https://docs.frappe.io/erpnext/personal-data-download
+│   │   └── Personal Data Deletion  →  https://docs.frappe.io/erpnext/personal-data-deletion
+│   ├── Deletion
+│   │   └── Deleting all transactions for the Company while retaining masters  →  https://docs.frappe.io/erpnext/deleting-all-transactions-for-the-company
+│   └── Help Articles
+│       ├── Export Data for Specific Year or Filter  →  https://docs.frappe.io/erpnext/export-data-for-specific-year-or-filter
+│       └── ERPNext Dashboards  →  https://docs.frappe.io/erpnext/erpnext-dashboards
+├── Users and Permissions
+│   ├── User Management
+│   │   ├── Adding Users  →  https://docs.frappe.io/erpnext/adding-users
+│   │   ├── Role Based Permissions  →  https://docs.frappe.io/erpnext/role-based-permissions
+│   │   ├── User Permissions  →  https://docs.frappe.io/erpnext/user-permissions
+│   │   ├── Administrator  →  https://docs.frappe.io/erpnext/administrator
+│   │   ├── Sharing  →  https://docs.frappe.io/erpnext/sharing
+│   │   ├── Change User Password  →  https://docs.frappe.io/erpnext/change-password
+│   │   └── Disable Any User  →  https://docs.frappe.io/erpnext/how-to-disable-users-in-the-erpnext-system
+│   ├── Roles and Permissions
+│   │   ├── Role Based Permissions  →  https://docs.frappe.io/erpnext/permissions
+│   │   ├── Role and Role Profile  →  https://docs.frappe.io/erpnext/role-and-role-profile
+│   │   ├── Role Permission for Page and Report  →  https://docs.frappe.io/erpnext/role-permission-for-page-and-report
+│   │   ├── Field Level Permission Management  →  https://docs.frappe.io/erpnext/changing-the-properties-of-a-field-based-on-role
+│   │   ├── Access Log  →  https://docs.frappe.io/erpnext/access-log
+│   │   ├── Perm Levels  →  https://docs.frappe.io/erpnext/perm-levels
+│   │   └── Company Restrictions for Item, Customer and Supplier  →  https://docs.frappe.io/erpnext/company-restrictions-for-item-customer-and-supplier
+│   └── Help Articles
+│       ├── Setup Two Factor Authentication  →  https://docs.frappe.io/erpnext/setup-two-factor-authentication
+│       ├── Setup Two Factor Authentication (v17+)  →  https://docs.frappe.io/erpnext/setup-new-2fa
+│       ├── Change existing user's email ID or Rename User  →  https://docs.frappe.io/erpnext/change-existing-users-email-id
+│       ├── Difference Between System User and Website User  →  https://docs.frappe.io/erpnext/difference-between-system-user-and-website-user
+│       ├── Setting Up Email Signature in ERPNext  →  https://docs.frappe.io/erpnext/setting-up-email-signature-in-erpnext
+│       ├── Edit Export/Print permissions for reports  →  https://docs.frappe.io/erpnext/how-to-grant-permissions-for-reports
+│       ├── User Permission based on Hierarchy  →  https://docs.frappe.io/erpnext/user-permission-based-on-hierarchy
+│       ├── Maximum User Limit Issue  →  https://docs.frappe.io/erpnext/how-to-fix-the-reached-maximum-user-limit-for-your-subscription-issue
+│       ├── Perm Level Error  →  https://docs.frappe.io/erpnext/perm-level-error-in-permission-manager
+│       └── Permission Error Problems  →  https://docs.frappe.io/erpnext/report-permission-error
+├── Accounting
+│   ├── Introduction
+│   │   ├── Accounting Introduction  →  https://docs.frappe.io/erpnext/accounting-introduction
+│   │   ├── How Transactions Affect the Ledger  →  https://docs.frappe.io/erpnext/how-transactions-affect-the-ledger
+│   │   ├── Understanding Debit and Credit  →  https://docs.frappe.io/erpnext/understand-debit-and-credit
+│   │   └── Accounting Workflows by Business Type  →  https://docs.frappe.io/erpnext/accounting-workflows-by-business-type
+│   ├── Accounting Setup
+│   │   ├── Accounts Settings  →  https://docs.frappe.io/erpnext/accounts-settings
+│   │   ├── Company accounting defaults  →  https://docs.frappe.io/erpnext/company-accounting-defaults
+│   │   ├── Fiscal Year  →  https://docs.frappe.io/erpnext/fiscal-year
+│   │   ├── Chart Of Accounts  →  https://docs.frappe.io/erpnext/chart-of-accounts
+│   │   ├── Cost Center  →  https://docs.frappe.io/erpnext/cost-center
+│   │   ├── Bank Accounts and Modes of Payment  →  https://docs.frappe.io/erpnext/bank-accounts-and-modes-of-payment
+│   │   ├── Payment Terms  →  https://docs.frappe.io/erpnext/payment-terms
+│   │   ├── Setting Up Taxes  →  https://docs.frappe.io/erpnext/setting-up-taxes
+│   │   ├── Default Receivable / Payable Account  →  https://docs.frappe.io/erpnext/default-receivable-payable-account
+│   │   └── Accounting Setup Checklist  →  https://docs.frappe.io/erpnext/accounting-setup-checklist
+│   ├── Migration and Opening Balances
+│   │   ├── Accounting Migration Overview  →  https://docs.frappe.io/erpnext/accounting-migration-overview
+│   │   ├── Prepare and Map Legacy Data  →  https://docs.frappe.io/erpnext/prepare-and-map-legacy-data
+│   │   ├── Import Accounting Masters  →  https://docs.frappe.io/erpnext/import-accounting-masters
+│   │   ├── Import Chart of Accounts  →  https://docs.frappe.io/erpnext/chart-of-accounts-importer
+│   │   ├── Opening Balance in Accounts  →  https://docs.frappe.io/erpnext/opening-balance
+│   │   ├── Opening Invoice Creation Tool  →  https://docs.frappe.io/erpnext/opening-invoice-creation-tool
+│   │   ├── Opening and Closing Balances  →  https://docs.frappe.io/erpnext/opening-and-closing
+│   │   ├── Import Advances, Unallocated Payments, Bank, Stock and Asset Balances  →  https://docs.frappe.io/erpnext/import-advances-unallocated-payments-bank-stock-and-asset-balances
+│   │   ├── Validate and Correct the Migration  →  https://docs.frappe.io/erpnext/validate-the-migration
+│   │   ├── Balance in Temporary Account  →  https://docs.frappe.io/erpnext/balance-in-temporary-account
+│   │   └── ERPNext QuickBooks Migrator  →  https://docs.frappe.io/erpnext/quickbooks-migrator
+│   ├── Sales and Receivables
+│   │   ├── Selling Cycle Ledger Impact  →  https://docs.frappe.io/erpnext/selling-cycle-ledger-impact
+│   │   ├── Sales Invoice  →  https://docs.frappe.io/erpnext/sales-invoice
+│   │   ├── Credit Note  →  https://docs.frappe.io/erpnext/credit-note
+│   │   ├── Accounts Receivables  →  https://docs.frappe.io/erpnext/accounts-receivables
+│   │   ├── Process Statement Of Accounts  →  https://docs.frappe.io/erpnext/process-statement-of-accounts
+│   │   ├── Sales Interest / Dunning  →  https://docs.frappe.io/erpnext/dunning
+│   │   ├── Subscription
+│   │   │   ├── Subscription  →  https://docs.frappe.io/erpnext/subscription
+│   │   │   ├── Subscription Plan  →  https://docs.frappe.io/erpnext/subscription-plan
+│   │   │   └── Subscription Settings  →  https://docs.frappe.io/erpnext/subscription-settings
+│   │   ├── Why Use a Common Receivable Account  →  https://docs.frappe.io/erpnext/common-receivable-account
+│   │   ├── Allocating Credit Note and Payment  →  https://docs.frappe.io/erpnext/allocating-credit-note-and-payment
+│   │   └── Accounting for Bad Debts  →  https://docs.frappe.io/erpnext/accounting-for-bad-debts
+│   ├── Purchase and Payables
+│   │   ├── Purchase Cycle Ledger Impact  →  https://docs.frappe.io/erpnext/purchase-cycle-ledger-impact
+│   │   ├── Purchase Invoice  →  https://docs.frappe.io/erpnext/purchase-invoice
+│   │   ├── Debit Note  →  https://docs.frappe.io/erpnext/debit-note
+│   │   └── Debit Note for Price Adjustment  →  https://docs.frappe.io/erpnext/debit-note-for-price-adjustment
+│   ├── Banking and Payments
+│   │   ├── Banking
+│   │   │   ├── Banking  →  https://docs.frappe.io/erpnext/banking-in-erpnext
+│   │   │   ├── Bank  →  https://docs.frappe.io/erpnext/bank
+│   │   │   ├── Bank Account  →  https://docs.frappe.io/erpnext/bank-account
+│   │   │   ├── Bank Guarantee  →  https://docs.frappe.io/erpnext/bank-guarantee
+│   │   │   └── Bank Transaction  →  https://docs.frappe.io/erpnext/bank-transaction
+│   │   ├── Payments
+│   │   │   ├── Set up Payments
+│   │   │   │   ├── Mode of Payment  →  https://docs.frappe.io/erpnext/mode-of-payment
+│   │   │   │   └── Payment Terms Template  →  https://docs.frappe.io/erpnext/payment-terms-template
+│   │   │   ├── Receive and Make Payments
+│   │   │   │   ├── Payment Entry  →  https://docs.frappe.io/erpnext/payment-entry
+│   │   │   │   ├── Payment Request  →  https://docs.frappe.io/erpnext/payment-request
+│   │   │   │   ├── Payment Order  →  https://docs.frappe.io/erpnext/payment-order
+│   │   │   │   ├── Receiving Bulk Payments  →  https://docs.frappe.io/erpnext/receiving-bulk-payments-in-erpnext
+│   │   │   │   └── Advance Payment Entry  →  https://docs.frappe.io/erpnext/advance-payment-entry
+│   │   │   ├── Special Payment Scenarios
+│   │   │   │   ├── Stale Cheque Accounting  →  https://docs.frappe.io/erpnext/stale-cheque-accounting
+│   │   │   │   ├── Payment Entry for Capital Account  →  https://docs.frappe.io/erpnext/payment-entry-for-capital-account
+│   │   │   │   ├── Book Petty Cash Entry  →  https://docs.frappe.io/erpnext/petty-cash-entry-in-erpnext
+│   │   │   │   ├── Invoice Discount in Payment Entry  →  https://docs.frappe.io/erpnext/managing-invoice-discount-in-the-payment-entry
+│   │   │   │   ├── Advance in Separate Party Account  →  https://docs.frappe.io/erpnext/advance-in-separate-party-account
+│   │   │   │   ├── Additional Charges in Payment  →  https://docs.frappe.io/erpnext/handing-deductions-in-payment-entry
+│   │   │   │   └── Post Dated Cheque Entry  →  https://docs.frappe.io/erpnext/post-dated-cheque-entry
+│   │   │   ├── Payment Ledger  →  https://docs.frappe.io/erpnext/user/manual/en/payment_ledger
+│   │   │   └── Managing TDS / TCS Deduction by Customer in Payment Entry  →  https://docs.frappe.io/erpnext/booking-customer-deducted-tds-in-payment-entry-in-erpnext
+│   │   ├── Reconcile Payments and Banks
+│   │   │   ├── Reconcile and Allocate Payments
+│   │   │   │   ├── Payment Reconciliation  →  https://docs.frappe.io/erpnext/payment-reconciliation
+│   │   │   │   ├── Single Payment Against Multiple Invoices  →  https://docs.frappe.io/erpnext/single-payment-multiple-invoices
+│   │   │   │   ├── Semi-Auto Payment Reconciliation  →  https://docs.frappe.io/erpnext/semi-auto-payment-reconciliation
+│   │   │   │   ├── Handling Excess Customer Payments  →  https://docs.frappe.io/erpnext/handling-excess-customer-payments
+│   │   │   │   └── Reconcile Advance Payment Made to the Supplier  →  https://docs.frappe.io/erpnext/reconcile-advance-payment-made-to-the-supplier
+│   │   │   ├── Bank Reconciliation  →  https://docs.frappe.io/erpnext/bank-reconciliation
+│   │   │   ├── Process Payment Reconciliation Tool  →  https://docs.frappe.io/erpnext/process-payment-reconciliation-tool
+│   │   │   └── Unreconcile Payments  →  https://docs.frappe.io/erpnext/unreconciliation
+│   │   └── Other Banking Facilities
+│   │       └── Invoice Discounting  →  https://docs.frappe.io/erpnext/invoice_discounting
+│   ├── General Ledger, Journals and Adjustments
+│   │   ├── Journal Entry  →  https://docs.frappe.io/erpnext/journal-entry
+│   │   ├── Journal Entry Template  →  https://docs.frappe.io/erpnext/journal-entry-template
+│   │   ├── Inter Company Journal Entry  →  https://docs.frappe.io/erpnext/inter-company-journal-entry
+│   │   ├── Repost Accounting Ledger  →  https://docs.frappe.io/erpnext/repost-accounting-ledger
+│   │   ├── Accounting Entries  →  https://docs.frappe.io/erpnext/accounting-entries
+│   │   ├── Immutable Ledger  →  https://docs.frappe.io/erpnext/immutable-ledger-in-erpnext
+│   │   ├── Adding reference to Journal Entry  →  https://docs.frappe.io/erpnext/adding-reference-to-journal-entry
+│   │   ├── Finance Book  →  https://docs.frappe.io/erpnext/finance-book
+│   │   ├── Manage Chart of Accounts
+│   │   │   ├── Merging Accounts  →  https://docs.frappe.io/erpnext/merging-accounts
+│   │   │   ├── Changing Parent Account  →  https://docs.frappe.io/erpnext/changing-parent-account
+│   │   │   ├── Freeze an Account  →  https://docs.frappe.io/erpnext/freeze-account
+│   │   │   ├── Rebuild the Chart of Accounts Tree  →  https://docs.frappe.io/erpnext/rebuild-tree
+│   │   │   └── Link Supplier and Customer with Common Party Accounting  →  https://docs.frappe.io/erpnext/common-party-accounting
+│   │   └── Discounts and Adjustments
+│   │       ├── Discount Accounting  →  https://docs.frappe.io/erpnext/discount_accounting
+│   │       ├── Difference Entry  →  https://docs.frappe.io/erpnext/difference-entry-button
+│   │       └── Book discount allowed and received separately  →  https://docs.frappe.io/erpnext/book-discount-allowed-and-received-separately
+│   ├── Taxes & Compliance
+│   │   ├── Tax Setup
+│   │   │   ├── Taxes  →  https://docs.frappe.io/erpnext/taxes
+│   │   │   ├── Tax Category  →  https://docs.frappe.io/erpnext/tax-category
+│   │   │   └── Tax Rule  →  https://docs.frappe.io/erpnext/tax-rule
+│   │   ├── Tax Templates
+│   │   │   ├── Item Tax Template  →  https://docs.frappe.io/erpnext/item-tax-template
+│   │   │   ├── Types in Tax Template  →  https://docs.frappe.io/erpnext/types-in-tax-template
+│   │   │   ├── Purchase Taxes and Charges Template  →  https://docs.frappe.io/erpnext/purchase-taxes-and-charges-template
+│   │   │   └── Sales Taxes and Charges Template  →  https://docs.frappe.io/erpnext/sales-taxes-and-charges-template
+│   │   ├── Tax Calculation
+│   │   │   ├── Include Tax or Charge in Valuation or Total?  →  https://docs.frappe.io/erpnext/difference-in-total-and-valuation-in-tax-and-charges
+│   │   │   ├── Tax on another tax amount  →  https://docs.frappe.io/erpnext/tax-on-another-tax-amount
+│   │   │   ├── Tax Inclusive Accounting  →  https://docs.frappe.io/erpnext/tax-inclusive-accounting
+│   │   │   └── Apply Tax on Another Tax or Charge  →  https://docs.frappe.io/erpnext/how-to-apply-tax-on-tax
+│   │   ├── Tax Withholding
+│   │   │   ├── Tax Withholding Category  →  https://docs.frappe.io/erpnext/tax-withholding-category
+│   │   │   └── Adjusting Withhold Amount  →  https://docs.frappe.io/erpnext/adjusting-withhold-amount
+│   │   └── Regional
+│   │       └── India
+│   │           ├── Stock Transfer with GST  →  https://docs.frappe.io/erpnext/stock-transfer-with-gst
+│   │           ├── GST for multiple branches  →  https://docs.frappe.io/erpnext/gst-for-multiple-branches
+│   │           ├── Generate GSTR-1 JSON File  →  https://docs.frappe.io/erpnext/update-gstr-1-data-in-gst-offline-tool
+│   │           ├── Naming Series as Per GST Rules  →  https://docs.frappe.io/erpnext/naming-series-as-per-gst-rules
+│   │           └── India GST FAQs: e-invoice and e-way bill  →  https://docs.frappe.io/erpnext/india-gst-help
+│   ├── Deferred Accounting
+│   │   ├── Deferred Revenue  →  https://docs.frappe.io/erpnext/deferred-revenue
+│   │   ├── Deferred Expense  →  https://docs.frappe.io/erpnext/deferred-expense
+│   │   ├── Deferred Accounting  →  https://docs.frappe.io/erpnext/deferred-accounting
+│   │   └── Process Deferred Accounting  →  https://docs.frappe.io/erpnext/process-deferred-accounting
+│   ├── Multi Currency
+│   │   ├── Currency  →  https://docs.frappe.io/erpnext/currency
+│   │   ├── Currency Exchange  →  https://docs.frappe.io/erpnext/currency-exchange
+│   │   ├── Multi Currency Accounting  →  https://docs.frappe.io/erpnext/multi-currency-accounting
+│   │   ├── Multi Currency Setup  →  https://docs.frappe.io/erpnext/multi-currency-setup
+│   │   ├── Exchange Rate Revaluation  →  https://docs.frappe.io/erpnext/exchange-rate-revaluation
+│   │   ├── Currency Exchange Settings  →  https://docs.frappe.io/erpnext/currency-exchange-settings
+│   │   ├── Manage Foreign Exchange Difference  →  https://docs.frappe.io/erpnext/manage-foreign-exchange-difference
+│   │   ├── Freeze Exchange Rate  →  https://docs.frappe.io/erpnext/exchange-rate-field-frozen
+│   │   └── Managing Transactions In Multiple Currency  →  https://docs.frappe.io/erpnext/managing-transactions-in-multiple-currencies
+│   ├── Accounting Segments
+│   │   ├── Accounting Dimensions Filters  →  https://docs.frappe.io/erpnext/accounting-dimension-filter
+│   │   ├── Cost Center Allocation  →  https://docs.frappe.io/erpnext/cost_center_allocation
+│   │   ├── Accounting Dimensions  →  https://docs.frappe.io/erpnext/accounting-dimensions
+│   │   └── Distributed Cost Center  →  https://docs.frappe.io/erpnext/distributed-cost-center
+│   ├── Budgets, Capital and Equity
+│   │   ├── Budgeting
+│   │   │   ├── Budget  →  https://docs.frappe.io/erpnext/budget
+│   │   │   ├── Budget Revision  →  https://docs.frappe.io/erpnext/budget-revision
+│   │   │   ├── Budget Variance Report  →  https://docs.frappe.io/erpnext/budget-variance-report
+│   │   │   └── Cost Center and Budgeting  →  https://docs.frappe.io/erpnext/cost-center-and-budgeting
+│   │   └── Capital and Equity
+│   │       ├── Shareholder Management  →  https://docs.frappe.io/erpnext/shareholder-management
+│   │       ├── Shareholder  →  https://docs.frappe.io/erpnext/shareholder
+│   │       ├── Share Transfer  →  https://docs.frappe.io/erpnext/share-transfer
+│   │       ├── Share Reports  →  https://docs.frappe.io/erpnext/share-reports
+│   │       └── Withdrawing Salary from Owner's Equity Account  →  https://docs.frappe.io/erpnext/withdrawing-salary-from-owners-equity-account
+│   ├── Reports
+│   │   ├── Accounting Reports  →  https://docs.frappe.io/erpnext/accounting-reports
+│   │   ├── Profit and Loss Report  →  https://docs.frappe.io/erpnext/profit-and-loss-report
+│   │   ├── Balance Sheet  →  https://docs.frappe.io/erpnext/balance-sheet
+│   │   ├── Cash Flow Report  →  https://docs.frappe.io/erpnext/cash-flow-report
+│   │   ├── General Ledger  →  https://docs.frappe.io/erpnext/general-ledger
+│   │   ├── Payment Ledger  →  https://docs.frappe.io/erpnext/payment_ledger
+│   │   ├── Accounts Receivable and Payable  →  https://docs.frappe.io/erpnext/accounts-receivable-and-payable
+│   │   ├── Financial Report Template  →  https://docs.frappe.io/erpnext/financial-report-template
+│   │   ├── Deferred Revenue/Expense Report  →  https://docs.frappe.io/erpnext/expense_report
+│   │   ├── Payment Terms Status Report  →  https://docs.frappe.io/erpnext/payment_terms_status_report
+│   │   ├── Using Custom API Rows in Financial Report Template  →  https://docs.frappe.io/erpnext/using-custom-api-rows-in-financial-report-template
+│   │   └── Customise Cash Flow Report  →  https://docs.frappe.io/erpnext/customise-cash-flow-report
+│   ├── Period Closing
+│   │   ├── Period Closing Voucher  →  https://docs.frappe.io/erpnext/period-closing-voucher
+│   │   ├── Accounting Period  →  https://docs.frappe.io/erpnext/accounting-period
+│   │   ├── Freeze Accounting Entries  →  https://docs.frappe.io/erpnext/freeze-accounting-entries
+│   │   └── Closing Accounting Books in ERPNext in v15  →  https://docs.frappe.io/erpnext/closing-accounting-books-in-erpnext
+│   └── Help Articles
+│       ├── Purchase Invoice - Account Type Error  →  https://docs.frappe.io/erpnext/purchase-invoice-account-type-error
+│       ├── Fixing Fiscal Year Error  →  https://docs.frappe.io/erpnext/fiscal-year-error
+│       ├── Round off Account Validation Message  →  https://docs.frappe.io/erpnext/round-off-account-validation
+│       ├── Delete entries linked with GL entries  →  https://docs.frappe.io/erpnext/delete-entries-linked-with-gl-entries
+│       ├── Invoice rounding issue  →  https://docs.frappe.io/erpnext/invoice-rounding-issue
+│       ├── Reverse Charge Mechanism (RCM)  →  https://docs.frappe.io/erpnext/reverse-charge-mechanism-rcm
+│       ├── Auto Repeat Recurring Orders and Invoices  →  https://docs.frappe.io/erpnext/auto-repeat-recurring-orders-and-invoices
+│       ├── Legacy Controller for Period Closing Voucher  →  https://docs.frappe.io/erpnext/legacy-controller-for-period-closing-voucher
+│       ├── GST API errors: credentials, GSTIN or "API credits exhausted"  →  https://docs.frappe.io/erpnext/gst-api-credentials-and-credits
+│       ├── Why is GST wrong or missing on my invoice?  →  https://docs.frappe.io/erpnext/gst-wrong-on-invoice
+│       ├── Why is my invoice missing from GSTR-1, or why don't the totals match?  →  https://docs.frappe.io/erpnext/gstr-1-missing-or-mismatch
+│       ├── e-Invoice shows Failed, has no IRN, or cannot be cancelled  →  https://docs.frappe.io/erpnext/e-invoice-failed-or-cancel
+│       ├── Why doesn't my purchase invoice match GSTR-2A or GSTR-2B?  →  https://docs.frappe.io/erpnext/purchase-reconciliation-gstr-2b-mismatch
+│       ├── Payment Reconciliation: invoice or payment missing, errors, closed periods  →  https://docs.frappe.io/erpnext/payment-reconciliation-problems
+│       ├── Correcting a Submitted Accounting Entry  →  https://docs.frappe.io/erpnext/correct-a-submitted-accounting-entry
+│       ├── Multi-currency FAQs  →  https://docs.frappe.io/erpnext/multi-currency-problems
+│       ├── e-Way bill FAQs  →  https://docs.frappe.io/erpnext/e-waybill-problems
+│       ├── Payment Entry: wrong outstanding, "already fully paid", accounts and currency differences  →  https://docs.frappe.io/erpnext/payment-entry-outstanding-and-currency-problems
+│       ├── Consolidated Financial Statements for Group Companies  →  https://docs.frappe.io/erpnext/consolidated-financial-statements
+│       ├── Input tax credit in ERPNext: ineligible ITC, ITC Claim Period and GSTR-3B  →  https://docs.frappe.io/erpnext/input-tax-credit-and-gstr-3b
+│       ├── Exports, SEZ and imports with GST in ERPNext  →  https://docs.frappe.io/erpnext/gst-exports-sez-and-imports
+│       ├── Why is the due date or payment schedule on my invoice wrong?  →  https://docs.frappe.io/erpnext/due-date-and-payment-terms-problems
+│       ├── UAE VAT 201 shows zero or wrong amounts, and ZATCA for Saudi Arabia  →  https://docs.frappe.io/erpnext/uae-vat-201-and-saudi-zatca-questions
+│       ├── Why do my P&L, Balance Sheet or Trial Balance show unexpected numbers?  →  https://docs.frappe.io/erpnext/financial-statements-show-unexpected-numbers
+│       ├── Journal Entry: party rows, copied rows and large entries  →  https://docs.frappe.io/erpnext/journal-entry-party-rows-and-large-entries
+│       ├── Fiscal year errors and opening balances: what to check  →  https://docs.frappe.io/erpnext/fiscal-year-and-opening-balance-problems
+│       ├── How do I send a Statement of Accounts to customers?  →  https://docs.frappe.io/erpnext/statement-of-accounts-problems
+│       ├── Why does the Gross Profit report differ from my P&L or Sales Register?  →  https://docs.frappe.io/erpnext/gross-profit-report-differences
+│       ├── Accounting dimension missing, mandatory or different in the ledger  →  https://docs.frappe.io/erpnext/accounting-dimension-problems
+│       └── Why doesn't my budget stop a transaction?  →  https://docs.frappe.io/erpnext/budget-not-blocking-and-budget-questions
+├── Assets
+│   ├── Introduction
+│   │   └── Overview  →  https://docs.frappe.io/erpnext/assets/introduction
+│   ├── Setup
+│   │   ├── Asset Category  →  https://docs.frappe.io/erpnext/asset-category
+│   │   ├── Asset Location  →  https://docs.frappe.io/erpnext/asset-location
+│   │   ├── Purchasing an Asset  →  https://docs.frappe.io/erpnext/purchasing-an-asset
+│   │   └── Asset  →  https://docs.frappe.io/erpnext/asset
+│   ├── Features
+│   │   ├── Depreciation
+│   │   │   ├── Depreciation  →  https://docs.frappe.io/erpnext/asset-depreciation
+│   │   │   ├── Depreciation Methods  →  https://docs.frappe.io/erpnext/depreciation-methods
+│   │   │   ├── Daily Depreciation Calculation  →  https://docs.frappe.io/erpnext/daily-depreciation
+│   │   │   ├── Asset Shift Allocation  →  https://docs.frappe.io/erpnext/asset-shift-allocation
+│   │   │   └── Using Finance Book for Asset Depreciation  →  https://docs.frappe.io/erpnext/using-finance-book-for-asset-depreciation
+│   │   ├── Maintenance
+│   │   │   ├── Asset Maintenance  →  https://docs.frappe.io/erpnext/asset-maintenance
+│   │   │   ├── Asset Maintenance Team  →  https://docs.frappe.io/erpnext/asset-maintenance-team
+│   │   │   ├── Asset Maintenance Log  →  https://docs.frappe.io/erpnext/asset-maintenance-log
+│   │   │   ├── Asset Movement  →  https://docs.frappe.io/erpnext/asset-movement
+│   │   │   ├── Asset Repair  →  https://docs.frappe.io/erpnext/asset-repair
+│   │   │   ├── Asset Value Adjustment  →  https://docs.frappe.io/erpnext/asset-value-adjustment
+│   │   │   └── Asset Capitalization  →  https://docs.frappe.io/erpnext/asset-capitalization
+│   │   └── Disposal
+│   │       ├── Selling an Asset  →  https://docs.frappe.io/erpnext/selling-an-asset
+│   │       └── Scrapping an Asset  →  https://docs.frappe.io/erpnext/scrapping-an-asset
+│   ├── Reports
+│   │   └── Asset Reports  →  https://docs.frappe.io/erpnext/asset-reports
+│   └── Help Articles
+│       ├── Moving Asset from Stock Item to Fixed Asset Item  →  https://docs.frappe.io/erpnext/moving-asset-from-stock-item-to-fixed-asset-item
+│       ├── Why is my asset depreciation not what I expect?  →  https://docs.frappe.io/erpnext/asset-depreciation-problems
+│       └── Asset FAQ: Creating from a purchase, selling, scrapping and status  →  https://docs.frappe.io/erpnext/asset-create-sell-scrap-problems
+├── Buying
+│   ├── Introduction to Buying Module  →  https://docs.frappe.io/erpnext/buying
+│   ├── Purchase Receipt  →  https://docs.frappe.io/erpnext/purchase-receipt
+│   ├── Buying Settings  →  https://docs.frappe.io/erpnext/buying-settings
+│   ├── Setup
+│   │   ├── Supplier Defaults  →  https://docs.frappe.io/erpnext/supplier-essentials
+│   │   ├── Supplier Group  →  https://docs.frappe.io/erpnext/supplier-group
+│   │   └── Supplier  →  https://docs.frappe.io/erpnext/supplier
+│   ├── Buying Transactions
+│   │   ├── Material Request  →  https://docs.frappe.io/erpnext/material-request
+│   │   ├── Request for Quotation  →  https://docs.frappe.io/erpnext/request-for-quotation
+│   │   ├── Supplier Quotation  →  https://docs.frappe.io/erpnext/supplier-quotation
+│   │   ├── Purchase Order  →  https://docs.frappe.io/erpnext/purchase-order
+│   │   ├── Purchase Invoice  →  https://docs.frappe.io/erpnext/purchase-invoice
+│   │   ├── Buying Cycle Ledger Impact  →  https://docs.frappe.io/erpnext/purchase-cycle-ledger-impact
+│   │   ├── Supplier Scorecard  →  https://docs.frappe.io/erpnext/supplier-scorecard
+│   │   ├── Create Supplier Quotation through Supplier Portal  →  https://docs.frappe.io/erpnext/how-to-create-a-supplier-quotation-through-the-supplier-portal
+│   │   └── Purchase Return  →  https://docs.frappe.io/erpnext/purchase-return
+│   ├── Reports
+│   │   ├── Buying Reports  →  https://docs.frappe.io/erpnext/buying_reports
+│   │   └── Procurement Tracker Report  →  https://docs.frappe.io/erpnext/procurement-tracker-report
+│   └── Help Articles
+│       ├── Maintaining Supplier's Item Code In the Item master  →  https://docs.frappe.io/erpnext/maintaining-suppliers-part-no-in-item
+│       ├── Purchasing in Different UoM  →  https://docs.frappe.io/erpnext/purchasing-in-different-unit
+│       ├── Amending Purchase Order after Submit  →  https://docs.frappe.io/erpnext/amending-purchase-order-after-submit
+│       ├── Calculating Freight in taxes in ERPNext  →  https://docs.frappe.io/erpnext/calculatin-freight-in-taxes-in-erpnext
+│       ├── Fetch shipping charges based item's value or weight  →  https://docs.frappe.io/erpnext/can-we-fetch-shipping-charges-based-items-value-or-weight-in-po
+│       ├── Purchase invoice for Services  →  https://docs.frappe.io/erpnext/item-creation-not-required-in-purchase-invoice
+│       └── Procurement Cycle Overview  →  https://docs.frappe.io/erpnext/procurement-cycle-overview
+├── Selling
+│   ├── Introduction to Selling Module  →  https://docs.frappe.io/erpnext/selling
+│   ├── Selling Cycle Ledger Impact  →  https://docs.frappe.io/erpnext/selling-cycle-ledger-impact
+│   ├── Selling Settings  →  https://docs.frappe.io/erpnext/selling-settings
+│   ├── Territory  →  https://docs.frappe.io/erpnext/territory
+│   ├── Setup
+│   │   ├── Customer
+│   │   │   ├── Customer  →  https://docs.frappe.io/erpnext/customer
+│   │   │   ├── Customer Group  →  https://docs.frappe.io/erpnext/customer-group
+│   │   │   ├── Contact  →  https://docs.frappe.io/erpnext/contact
+│   │   │   ├── Address  →  https://docs.frappe.io/erpnext/address
+│   │   │   ├── Address Template  →  https://docs.frappe.io/erpnext/address-template
+│   │   │   ├── Credit Limit  →  https://docs.frappe.io/erpnext/credit-limit
+│   │   │   ├── Customer, Contact and Address Relationship  →  https://docs.frappe.io/erpnext/customer-contact-and-address-relationship
+│   │   │   └── Customer Portal  →  https://docs.frappe.io/erpnext/customer-portal
+│   │   └── Terms And Conditions  →  https://docs.frappe.io/erpnext/terms-and-conditions
+│   ├── Sales Transactions
+│   │   ├── Quotation  →  https://docs.frappe.io/erpnext/quotation
+│   │   ├── Sales Order
+│   │   │   ├── Sales Order  →  https://docs.frappe.io/erpnext/sales-order
+│   │   │   ├── Packing List  →  https://docs.frappe.io/erpnext/packing-list
+│   │   │   ├── Sales Order Type: Sales, Maintenance, Shopping Cart  →  https://docs.frappe.io/erpnext/sales-order-type
+│   │   │   ├── Maintenance Sales Orders  →  https://docs.frappe.io/erpnext/maintenance-sales-orders
+│   │   │   ├── Close Sales Order  →  https://docs.frappe.io/erpnext/close-sales-order
+│   │   │   ├── Amending Sales Order after Submit  →  https://docs.frappe.io/erpnext/amending-sales-order-after-submit
+│   │   │   ├── Partial Fulfilment of Sales Order  →  https://docs.frappe.io/erpnext/partial-fulfilment-of-sales-order
+│   │   │   ├── Short Close Multiple Orders  →  https://docs.frappe.io/erpnext/how-to-short-close-multiple-orders-in-erpnext
+│   │   │   └── Stock Reservation  →  https://docs.frappe.io/erpnext/stock-reservation
+│   │   ├── Proforma Invoice  →  https://docs.frappe.io/erpnext/proforma-invoice
+│   │   ├── Delivery Note  →  https://docs.frappe.io/erpnext/delivery-note
+│   │   ├── Sales Invoice  →  https://docs.frappe.io/erpnext/sales-invoice
+│   │   ├── Payment Entry  →  https://docs.frappe.io/erpnext/payment-entry
+│   │   ├── Sales Return  →  https://docs.frappe.io/erpnext/sales-return
+│   │   ├── Blanket Order  →  https://docs.frappe.io/erpnext/blanket-order
+│   │   ├── Drop Ship  →  https://docs.frappe.io/erpnext/drop-shipping-in-erpnext
+│   │   └── Inter Company Invoices  →  https://docs.frappe.io/erpnext/inter-company-invoices
+│   ├── Sales Performance and Incentives
+│   │   ├── Sales Person  →  https://docs.frappe.io/erpnext/sales-person
+│   │   ├── Sales Person Target Allocation  →  https://docs.frappe.io/erpnext/sales-person-target-allocation
+│   │   ├── Sales Commission  →  https://docs.frappe.io/erpnext/how-to-give-commission-to-sales-partner
+│   │   ├── Setting Company Sales Goal  →  https://docs.frappe.io/erpnext/setting-company-sales-goal
+│   │   ├── Calculate Incentive For Sales Team  →  https://docs.frappe.io/erpnext/calculate-incentive-for-sales-team
+│   │   ├── Sales Partner Commission  →  https://docs.frappe.io/erpnext/sales-partner
+│   │   └── Sales Persons in the Sales Transactions  →  https://docs.frappe.io/erpnext/sales-persons-in-the-sales-transactions
+│   ├── Pricing, Promotions and Loyalty
+│   │   ├── Pricing Rule  →  https://docs.frappe.io/erpnext/pricing-rule
+│   │   ├── Price List  →  https://docs.frappe.io/erpnext/price-lists
+│   │   ├── Applying a Discount  →  https://docs.frappe.io/erpnext/applying-discount
+│   │   ├── Adding Margin  →  https://docs.frappe.io/erpnext/adding-margin
+│   │   ├── Coupon Code  →  https://docs.frappe.io/erpnext/coupon-code
+│   │   ├── Promotional Scheme  →  https://docs.frappe.io/erpnext/promotional-scheme
+│   │   ├── Loyalty Program  →  https://docs.frappe.io/erpnext/loyalty-program
+│   │   └── Precent Item rate change in the Sales Cycle  →  https://docs.frappe.io/erpnext/change-the-rate-of-items-in-the-sales-cycle
+│   ├── Reports
+│   │   └── Sales Reports  →  https://docs.frappe.io/erpnext/sales-analytics
+│   └── Help Articles
+│       ├── Setting up "Buy 1 Get 1 Free" Pricing Rule  →  https://docs.frappe.io/erpnext/setting-up-buy-1-get-1-free-pricing-rule
+│       ├── Sales Invoice without an Item  →  https://docs.frappe.io/erpnext/sales-invoice-without-an-item
+│       ├── Selling in Different UoM  →  https://docs.frappe.io/erpnext/Selling-in-different-UOM
+│       ├── Drop Ship Between Subsidiary Companies  →  https://docs.frappe.io/erpnext/assistance-sales-purchase-between-companies
+│       ├── Request for Raw Materials from Sales Order  →  https://docs.frappe.io/erpnext/request-for-raw-materials-from-sales-order
+│       ├── Incoterm and Named Place  →  https://docs.frappe.io/erpnext/incoterm-and-named-place
+│       ├── Restrict Sales Users to specific Customers and Transactions  →  https://docs.frappe.io/erpnext/salesperson-permissions
+│       ├── Why can't I invoice a Sales Order or Delivery Note the way I expect?  →  https://docs.frappe.io/erpnext/invoice-from-sales-order-or-delivery-note
+│       ├── Why can't I cancel, delete or change a Sales Order or Sales Invoice?  →  https://docs.frappe.io/erpnext/cancel-delete-or-change-sales-documents
+│       └── Sales returns and credit notes: price difference, wrong rate or warehouse  →  https://docs.frappe.io/erpnext/sales-returns-and-credit-notes-problems
+├── ERPNext CRM
+│   ├── Introduction to CRM  →  https://docs.frappe.io/erpnext/CRM
+│   ├── Setup
+│   │   ├── Lead Source  →  https://docs.frappe.io/erpnext/lead_source
+│   │   ├── Opportunity Type  →  https://docs.frappe.io/erpnext/opportunity_type
+│   │   ├── Campaign  →  https://docs.frappe.io/erpnext/campaign
+│   │   └── CRM Settings  →  https://docs.frappe.io/erpnext/crm_settings
+│   ├── Features
+│   │   ├── Lead  →  https://docs.frappe.io/erpnext/lead
+│   │   ├── Opportunity  →  https://docs.frappe.io/erpnext/opportunity
+│   │   ├── Appointment  →  https://docs.frappe.io/erpnext/appointment
+│   │   ├── Sales Stage  →  https://docs.frappe.io/erpnext/sales_stage
+│   │   ├── Contract  →  https://docs.frappe.io/erpnext/contract
+│   │   ├── Email Campaign  →  https://docs.frappe.io/erpnext/email-campaign
+│   │   └── Newsletter
+│   │       ├── Email Group  →  https://docs.frappe.io/erpnext/email_group
+│   │       └── Newsletter  →  https://docs.frappe.io/erpnext/newsletter
+│   ├── Tools
+│   │   ├── Appointment Booking Settings  →  https://docs.frappe.io/erpnext/appointment-booking-settings
+│   │   ├── Social Media Settings  →  https://docs.frappe.io/erpnext/social-media-settings
+│   │   ├── Twitter Settings  →  https://docs.frappe.io/erpnext/twitter-settings
+│   │   └── LinkedIn Settings  →  https://docs.frappe.io/erpnext/linkedin-settings
+│   ├── Reports
+│   │   ├── CRM Reports  →  https://docs.frappe.io/erpnext/crm_reports
+│   │   ├── Sales Pipeline  →  https://docs.frappe.io/erpnext/sales-pipeline
+│   │   └── CRM Analytics  →  https://docs.frappe.io/erpnext/sales_funnel
+│   └── Help Articles
+│       ├── Difference between Lead, Contact, and Customer  →  https://docs.frappe.io/erpnext/difference_between_lead_contact_and_customer
+│       └── Automate Lead Creation  →  https://docs.frappe.io/erpnext/automate_lead_capturing
+├── Stock
+│   ├── Introduction to Stock Module  →  https://docs.frappe.io/erpnext/stock
+│   ├── Warehouse  →  https://docs.frappe.io/erpnext/warehouse
+│   ├── Setup
+│   │   ├── Stock Masters  →  https://docs.frappe.io/erpnext/stock-masters
+│   │   ├── Item
+│   │   │   ├── Item  →  https://docs.frappe.io/erpnext/item
+│   │   │   ├── Item Group  →  https://docs.frappe.io/erpnext/item-group
+│   │   │   ├── Unit of Measure (UoM)  →  https://docs.frappe.io/erpnext/uom
+│   │   │   ├── Serial and Batch  →  https://docs.frappe.io/erpnext/serial-and-batch
+│   │   │   ├── Item Variants  →  https://docs.frappe.io/erpnext/item-variants
+│   │   │   ├── Item Attribute  →  https://docs.frappe.io/erpnext/item-attribute
+│   │   │   ├── Brand  →  https://docs.frappe.io/erpnext/brand
+│   │   │   ├── Manufacturer  →  https://docs.frappe.io/erpnext/manufacturer
+│   │   │   └── Party Specific Item  →  https://docs.frappe.io/erpnext/party-specific-item
+│   │   ├── Item Pricing
+│   │   │   ├── Pricing  →  https://docs.frappe.io/erpnext/pricing
+│   │   │   ├── Price Lists  →  https://docs.frappe.io/erpnext/price-lists
+│   │   │   └── Item Price  →  https://docs.frappe.io/erpnext/item-price
+│   │   ├── Opening Stock  →  https://docs.frappe.io/erpnext/opening-stock
+│   │   ├── Stock Settings  →  https://docs.frappe.io/erpnext/stock-settings
+│   │   ├── Stock Accounting
+│   │   │   ├── Accounting Of Inventory Stock  →  https://docs.frappe.io/erpnext/accounting-of-inventory-stock
+│   │   │   ├── Perpetual Inventory  →  https://docs.frappe.io/erpnext/perpetual-inventory
+│   │   │   └── Periodic Inventory  →  https://docs.frappe.io/erpnext/periodic-inventory
+│   │   └── Inventory Valuation
+│   │       ├── FIFO and Moving Average  →  https://docs.frappe.io/erpnext/fifo-and-moving-average
+│   │       └── Standard Valuation Rate  →  https://docs.frappe.io/erpnext/standard-valuation-rate
+│   ├── Features
+│   │   ├── Stock Transactions  →  https://docs.frappe.io/erpnext/stock-transactions
+│   │   ├── Purchase Receipt  →  https://docs.frappe.io/erpnext/purchase-receipt
+│   │   ├── Delivery Note  →  https://docs.frappe.io/erpnext/delivery-note
+│   │   ├── Stock Entry  →  https://docs.frappe.io/erpnext/stock-entry
+│   │   ├── Product Bundle  →  https://docs.frappe.io/erpnext/product-bundle
+│   │   ├── Stock Reconciliation  →  https://docs.frappe.io/erpnext/stock-reconciliation
+│   │   ├── Stock Reservation  →  https://docs.frappe.io/erpnext/stock-reservation
+│   │   ├── Pricing Rule  →  https://docs.frappe.io/erpnext/pricing-rule
+│   │   ├── Stock Inspection  →  https://docs.frappe.io/erpnext/stock-inspection
+│   │   ├── Serialized & Batches Inventory
+│   │   │   ├── Batch  →  https://docs.frappe.io/erpnext/batch
+│   │   │   ├── Serial Number  →  https://docs.frappe.io/erpnext/serial-no
+│   │   │   └── Serial and Batch Bundle  →  https://docs.frappe.io/erpnext/serial-and-batch-bundle
+│   │   ├── Shipping Rule  →  https://docs.frappe.io/erpnext/shipping-rule
+│   │   ├── Delivery Trip  →  https://docs.frappe.io/erpnext/delivery-trip
+│   │   ├── Track Purchases In Accounts  →  https://docs.frappe.io/erpnext/track-purchases-in-accounts
+│   │   ├── Landed Cost Voucher  →  https://docs.frappe.io/erpnext/stock-transactions-landed-cost-voucher
+│   │   ├── Quality Inspection  →  https://docs.frappe.io/erpnext/quality-inspection
+│   │   ├── Stock Adjustment / COGS with Negative Stock  →  https://docs.frappe.io/erpnext/stock-adjustment-cogs-with-negative-stock
+│   │   ├── Stock Closing Entry  →  https://docs.frappe.io/erpnext/stock-closing-entry
+│   │   ├── Disassembly Order  →  https://docs.frappe.io/erpnext/disassembly-order
+│   │   ├── Inventory Account  →  https://docs.frappe.io/erpnext/inventory-account
+│   │   ├── Inventory Dimension  →  https://docs.frappe.io/erpnext/inventory_dimension
+│   │   ├── Managing Batch wise Inventory  →  https://docs.frappe.io/erpnext/managing-batch-wise-inventory
+│   │   ├── Retaining Sample Stock  →  https://docs.frappe.io/erpnext/retain-sample-stock
+│   │   ├── Auto Creation of Material Request  →  https://docs.frappe.io/erpnext/auto-creation-of-material-request
+│   │   ├── Item Alternative  →  https://docs.frappe.io/erpnext/item-alternative
+│   │   ├── Shipment  →  https://docs.frappe.io/erpnext/shipment
+│   │   ├── Installation Note  →  https://docs.frappe.io/erpnext/installation-note
+│   │   ├── Pick List  →  https://docs.frappe.io/erpnext/pick-list
+│   │   ├── Putaway Rule  →  https://docs.frappe.io/erpnext/putaway-rule
+│   │   ├── Packing Slip  →  https://docs.frappe.io/erpnext/packing-slip
+│   │   ├── Landed cost Voucher  →  https://docs.frappe.io/erpnext/landed-cost-voucher
+│   │   ├── Rules  →  https://docs.frappe.io/erpnext/rules
+│   │   ├── Projected Quantity  →  https://docs.frappe.io/erpnext/projected-quantity
+│   │   ├── Weekly Auto Repost  →  https://docs.frappe.io/erpnext/weekly-auto-repost
+│   │   ├── Use Inline Serial / Batch Editor  →  https://docs.frappe.io/erpnext/use-inline-serial-batch-editor
+│   │   └── Use Serial No Wise Valuation  →  https://docs.frappe.io/erpnext/use-serial-no-wise-valuation
+│   ├── Tools
+│   │   ├── Stock Reposting Settings  →  https://docs.frappe.io/erpnext/stock-reposting-settings
+│   │   └── Repost Item Valuation  →  https://docs.frappe.io/erpnext/repost-item-valuation
+│   ├── Reports
+│   │   ├── Stock Ledger Report  →  https://docs.frappe.io/erpnext/stock-ledger
+│   │   ├── Stock Level Report  →  https://docs.frappe.io/erpnext/stock-level-report
+│   │   ├── Quick Stock Balance  →  https://docs.frappe.io/erpnext/quick-stock-balance
+│   │   ├── Closing Stock Balance  →  https://docs.frappe.io/erpnext/closing-stock-balance
+│   │   ├── Stock Value and Account Value Comparison Report  →  https://docs.frappe.io/erpnext/stock-value-account-value-comparison
+│   │   ├── Stock Ledger Variance Report  →  https://docs.frappe.io/erpnext/stock-reposting
+│   │   ├── Serial No and Batch Traceability Report  →  https://docs.frappe.io/erpnext/serial-and-batch-traceability-report
+│   │   ├── Negative Batch Report  →  https://docs.frappe.io/erpnext/stock/reports/negative-batch-report
+│   │   ├── Item Where Used Report  →  https://docs.frappe.io/erpnext/item-where-used-report
+│   │   ├── Stock Ledger Entries of Cancelled Vouchers  →  https://docs.frappe.io/erpnext/stock-ledger-entries-of-cancelled-vouchers
+│   │   └── Stock Value Comparison  →  https://docs.frappe.io/erpnext/stock-value-comparison
+│   ├── Help Articles
+│   │   ├── Change Valuation Method  →  https://docs.frappe.io/erpnext/change-valuation-method
+│   │   ├── Managing Fractions in UOM  →  https://docs.frappe.io/erpnext/managing-fractions-in-uom
+│   │   ├── Serial Number Naming  →  https://docs.frappe.io/erpnext/serial-no-naming
+│   │   ├── Delivery Note Negative Stock Error  →  https://docs.frappe.io/erpnext/delivery-note-stock-error
+│   │   ├── Maintain Stock field Frozen in the Item master  →  https://docs.frappe.io/erpnext/maintain-stock-field-frozen-in-item-master
+│   │   ├── Cannot enable Serial and Batch Number  →  https://docs.frappe.io/erpnext/not-able-to-select-has-serial-no-batch-option-in-item-list
+│   │   ├── Value Out of Sync Error: Stock Balance and Stock Account Balance Syncing  →  https://docs.frappe.io/erpnext/stock-balance-and-stock-account-balance-syncing
+│   │   ├── Linking stock warehouse and accounts  →  https://docs.frappe.io/erpnext/warehouse-ledger-link
+│   │   ├── Allow Over Delivery/Billing  →  https://docs.frappe.io/erpnext/allow-over-delivery-billing-against-sales-order-upto-certain-limit
+│   │   ├── Item Codification  →  https://docs.frappe.io/erpnext/item-codification
+│   │   ├── Track Items Using Barcode  →  https://docs.frappe.io/erpnext/track-items-using-barcode
+│   │   ├── Item Valuation Setup and Transactions  →  https://docs.frappe.io/erpnext/item-valuation-transactions
+│   │   ├── FIFO and Moving Average calculation difference  →  https://docs.frappe.io/erpnext/calculation-of-valuation-rate-in-fifo-and-moving-average
+│   │   ├── Serialised Item Valuation Rate calculation  →  https://docs.frappe.io/erpnext/how-is-valuation-rate-of-serialised-item-calculated-in-erpnext
+│   │   ├── Perpetual Inventory for Non-stock Item  →  https://docs.frappe.io/erpnext/perpetual-inventory-for-non-stock-item
+│   │   ├── Material Transfer from Delivery Note and Purchase Receipt  →  https://docs.frappe.io/erpnext/material-transfer-from-delivery-note
+│   │   ├── Migrate To Perpetual Inventory  →  https://docs.frappe.io/erpnext/migrate-to-perpetual-inventory
+│   │   ├── Purpose of Stock Received but not Billed  →  https://docs.frappe.io/erpnext/stock-received-but-not-billed
+│   │   ├── Opening Stock Balance Entry for Serialized and Batch Item  →  https://docs.frappe.io/erpnext/opening-stock-balance-entry-for-serialized-and-batch-item
+│   │   ├── Stock Entry Purpose  →  https://docs.frappe.io/erpnext/stock-entry-purpose
+│   │   ├── Repack Entry  →  https://docs.frappe.io/erpnext/repack-entry
+│   │   ├── Delivery from Sales Invoice  →  https://docs.frappe.io/erpnext/update-stock-option-in-sales-invoice
+│   │   ├── Return Rejected Items  →  https://docs.frappe.io/erpnext/return-rejected-item
+│   │   ├── Purpose of Stock Delivered But Not Billed  →  https://docs.frappe.io/erpnext/purpose-of-stock-delivered-but-not-billed
+│   │   ├── How to create and print proforma invoice in ERPNext  →  https://docs.frappe.io/erpnext/how-to-create-and-print-proforma-invoice-in-erpnext
+│   │   ├── Why is my valuation rate or stock value negative or abnormally high?  →  https://docs.frappe.io/erpnext/why-is-my-valuation-rate-or-stock-value-negative-or-abnormally-high
+│   │   ├── How to Manage Material Transfers and Goods in Transit  →  https://docs.frappe.io/erpnext/how-to-manage-material-transfers-and-goods-in-transit
+│   │   └── Item Dashboard stock does not match the Stock Ledger or Stock Balance report  →  https://docs.frappe.io/erpnext/item-dashboard-stock-does-not-match-the-stock-ledger-or-stock-balance-report
+│   └── Stock FAQs  →  https://docs.frappe.io/erpnext/faqs
+├── Point of Sale
+│   ├── Introduction  →  https://docs.frappe.io/erpnext/point-of-sale
+│   ├── Point of Sale  →  https://docs.frappe.io/erpnext/point-of-sales
+│   ├── Getting Started  →  https://docs.frappe.io/erpnext/point-of-sale/setup
+│   ├── POS Profile  →  https://docs.frappe.io/erpnext/pos-profile
+│   ├── POS Workflows  →  https://docs.frappe.io/erpnext/pos-workflows
+│   ├── POS Invoice Consolidation  →  https://docs.frappe.io/erpnext/pos-invoice-consolidation
+│   └── Help Articles
+│       └── Loyalty points redemption in POS  →  https://docs.frappe.io/erpnext/loyalty-points-redemption-in-pos
+├── Manufacturing
+│   ├── Introduction
+│   │   ├── Manufacturing in ERPNext  →  https://docs.frappe.io/erpnext/manufacturing
+│   │   └── Manufacturing Dashboard  →  https://docs.frappe.io/erpnext/manufacturing-dashboard
+│   ├── Setup
+│   │   ├── Bill Of Materials  →  https://docs.frappe.io/erpnext/bill-of-materials
+│   │   ├── Workstation Type  →  https://docs.frappe.io/erpnext/workstation_type
+│   │   ├── Manufacturing Operation  →  https://docs.frappe.io/erpnext/operation
+│   │   ├── Workstation  →  https://docs.frappe.io/erpnext/workstation
+│   │   └── Routing  →  https://docs.frappe.io/erpnext/routing
+│   ├── Features
+│   │   ├── Production and Material Planning  →  https://docs.frappe.io/erpnext/production-and-material-planning
+│   │   ├── Produce an Item at Each Operation  →  https://docs.frappe.io/erpnext/track-semi-finished-goods
+│   │   ├── Stock Reservation for Work Order  →  https://docs.frappe.io/erpnext/stock-reservation-for-work-order
+│   │   ├── Stock Reservation for Production Plan  →  https://docs.frappe.io/erpnext/stock-reservation-for-production-plan
+│   │   ├── Material Requirements Planning (MRP)  →  https://docs.frappe.io/erpnext/material-requirements-planning-mrp
+│   │   ├── Capacity Planning based on Work Order  →  https://docs.frappe.io/erpnext/capacity-planning
+│   │   ├── Capacity Planning based on Production Order  →  https://docs.frappe.io/erpnext/capacity-planning-based-on-production-order
+│   │   ├── Capacity Planning  →  https://docs.frappe.io/erpnext/production-and-material-planning-capacity-planning
+│   │   ├── Downtime Entry  →  https://docs.frappe.io/erpnext/downtime-entry
+│   │   ├── Secondary Items  →  https://docs.frappe.io/erpnext/secondary-items
+│   │   ├── Production Plan Schedule  →  https://docs.frappe.io/erpnext/production-plan-schedule
+│   │   ├── Alternative Finished Goods  →  https://docs.frappe.io/erpnext/alternative-finished-goods
+│   │   ├── Batch Split  →  https://docs.frappe.io/erpnext/batch-split
+│   │   └── Production Plan Visualizer  →  https://docs.frappe.io/erpnext/production-plan-visualizer
+│   ├── Tools
+│   │   ├── BOM Update Tool  →  https://docs.frappe.io/erpnext/bom-update-tool
+│   │   ├── BOM Comparison Tool  →  https://docs.frappe.io/erpnext/bom-comparison-tool
+│   │   ├── Multi-level BOM Creator  →  https://docs.frappe.io/erpnext/bom-creator
+│   │   └── Multi-level BOM Creator (New)  →  https://docs.frappe.io/erpnext/bom-creator-new
+│   ├── Important DocTypes
+│   │   ├── Production Plan  →  https://docs.frappe.io/erpnext/production-plan
+│   │   ├── Work Order  →  https://docs.frappe.io/erpnext/work-order
+│   │   ├── Job Card  →  https://docs.frappe.io/erpnext/job-card
+│   │   └── Plant Floor  →  https://docs.frappe.io/erpnext/plant-floor
+│   ├── Reports
+│   │   ├── Manufacturing Reports  →  https://docs.frappe.io/erpnext/manufacturing-reports
+│   │   ├── Work Order Summary  →  https://docs.frappe.io/erpnext/work-order-summary
+│   │   ├── BOM Search  →  https://docs.frappe.io/erpnext/bom-search
+│   │   ├── Job Card Summary  →  https://docs.frappe.io/erpnext/job-card-summary
+│   │   ├── BOM Stock Report  →  https://docs.frappe.io/erpnext/bom-stock-report
+│   │   ├── BOM Operations Time  →  https://docs.frappe.io/erpnext/bom-operation-time
+│   │   ├── BOM Explorer  →  https://docs.frappe.io/erpnext/bom_explorer
+│   │   ├── Open Work Order Report  →  https://docs.frappe.io/erpnext/open-work-orders
+│   │   ├── Forecasting Using Exponential Smoothing  →  https://docs.frappe.io/erpnext/demand-driven-forecasting
+│   │   ├── Production Planning Report  →  https://docs.frappe.io/erpnext/production-planning-report
+│   │   ├── Quality Inspection Summary  →  https://docs.frappe.io/erpnext/quality-inspction-summary
+│   │   ├── Production Analytics  →  https://docs.frappe.io/erpnext/production-analytics
+│   │   ├── Downtime Analysis  →  https://docs.frappe.io/erpnext/downtime-analysis
+│   │   ├── Work Order Consumed Materials  →  https://docs.frappe.io/erpnext/work-order-consumed-materials
+│   │   ├── Returned Materials Against Work Order  →  https://docs.frappe.io/erpnext/returned_materials_against_work_order
+│   │   ├── Issued Items Against Work Order  →  https://docs.frappe.io/erpnext/consumed-materials-in-production
+│   │   └── BOM Stock Analysis  →  https://docs.frappe.io/erpnext/bom-stock-analysis
+│   ├── Help Articles
+│   │   ├── BOM Costing in different Currency  →  https://docs.frappe.io/erpnext/bom-costing-in-different-currency
+│   │   ├── Managing Multi-level BOM  →  https://docs.frappe.io/erpnext/managing-multi-level-bom
+│   │   ├── Raw material valuation  →  https://docs.frappe.io/erpnext/valuation-based-on-field-in-bom
+│   │   ├── Material consumption  →  https://docs.frappe.io/erpnext/material_consumption
+│   │   ├── Manufacturing without creating BOM  →  https://docs.frappe.io/erpnext/manufacturing-without-creating-bom
+│   │   ├── Multiple finished goods with single raw material  →  https://docs.frappe.io/erpnext/how-to-handle-a-scenario-of-1-raw-material-multiple-finish-goods
+│   │   ├── Customer Provided Items  →  https://docs.frappe.io/erpnext/customer-provided-items
+│   │   └── Production Scrap Management  →  https://docs.frappe.io/erpnext/scrap-management
+│   └── Manufacturing Settings  →  https://docs.frappe.io/erpnext/manufacturing-settings
+├── Quality
+│   ├── Introduction  →  https://docs.frappe.io/erpnext/quality-management
+│   ├── Setup
+│   │   ├── Quality Goal  →  https://docs.frappe.io/erpnext/quality_goal
+│   │   └── Quality Procedure  →  https://docs.frappe.io/erpnext/quality_procedure
+│   └── Features
+│       ├── Quality Review  →  https://docs.frappe.io/erpnext/quality_review
+│       ├── Quality Action  →  https://docs.frappe.io/erpnext/quality_action
+│       ├── Non Conformance  →  https://docs.frappe.io/erpnext/non-conformance
+│       ├── Quality Feedback Template  →  https://docs.frappe.io/erpnext/quality-feedback-template
+│       ├── Quality Feedback  →  https://docs.frappe.io/erpnext/quality_feedback
+│       └── Quality Meeting  →  https://docs.frappe.io/erpnext/quality_meeting
+├── Subcontracting
+│   ├── Introduction  →  https://docs.frappe.io/erpnext/subcontracting-in-erpnext
+│   ├── Subcontracting  →  https://docs.frappe.io/erpnext/subcontracting
+│   ├── Subcontracting Inward  →  https://docs.frappe.io/erpnext/subcontracting-inward
+│   └── Reports  →  https://docs.frappe.io/erpnext/subcontracting/reports
+├── Projects
+│   ├── Introduction
+│   │   └── Project Overview  →  https://docs.frappe.io/erpnext/projects-introduction
+│   ├── Setup
+│   │   ├── Getting Started  →  https://docs.frappe.io/erpnext/projects/introduction/getting-started
+│   │   ├── Project Settings  →  https://docs.frappe.io/erpnext/projects/project-settings
+│   │   ├── Project Type  →  https://docs.frappe.io/erpnext/project-type
+│   │   ├── Project Template  →  https://docs.frappe.io/erpnext/project-template
+│   │   ├── Activity Type  →  https://docs.frappe.io/erpnext/activity-type
+│   │   └── Activity Cost  →  https://docs.frappe.io/erpnext/activity-cost
+│   ├── Project & Task
+│   │   ├── Project  →  https://docs.frappe.io/erpnext/project
+│   │   ├── Tasks  →  https://docs.frappe.io/erpnext/tasks
+│   │   ├── Project Views  →  https://docs.frappe.io/erpnext/project-views
+│   │   ├── Project Update  →  https://docs.frappe.io/erpnext/project-update
+│   │   └── Project from Customer Portal  →  https://docs.frappe.io/erpnext/project-customer-portal
+│   ├── Timesheet & Billing
+│   │   ├── Time Tracking  →  https://docs.frappe.io/erpnext/time-tracking
+│   │   ├── Timesheet  →  https://docs.frappe.io/erpnext/timesheets
+│   │   ├── Time Based Payout  →  https://docs.frappe.io/erpnext/time-based-payout
+│   │   ├── Sales Invoice from Timesheet  →  https://docs.frappe.io/erpnext/sales-invoice-from-timesheet
+│   │   ├── Salary Slip from Timesheet  →  https://docs.frappe.io/erpnext/salary-slip-from-timesheet
+│   │   ├── Timesheet against Work Order  →  https://docs.frappe.io/erpnext/timesheet-against-work-order
+│   │   └── Timer in Timesheets  →  https://docs.frappe.io/erpnext/timer-in-timesheets
+│   ├── Costing & Expenses
+│   │   ├── Project Costing  →  https://docs.frappe.io/erpnext/project-costing
+│   │   ├── Project Profitability  →  https://docs.frappe.io/erpnext/project-profitability
+│   │   └── Project and Managing Expenses  →  https://docs.frappe.io/erpnext/project-expense-claims
+│   ├── Reports
+│   │   └── Project Reports  →  https://docs.frappe.io/erpnext/project-reports
+│   └── Help Articles
+│       ├── Make A Colorful Gantt Chart  →  https://docs.frappe.io/erpnext/make-a-colorful-gantt-chart
+│       └── Bulk Assign Tasks in a Project  →  https://docs.frappe.io/erpnext/bulk-assign-tasks-in-a-project
+├── Support
+│   ├── Support Issues  →  https://docs.frappe.io/erpnext/support-issues
+│   ├── Support Settings  →  https://docs.frappe.io/erpnext/support-settings
+│   ├── Service Level Agreement  →  https://docs.frappe.io/erpnext/service-level-agreement
+│   ├── Support Reports  →  https://docs.frappe.io/erpnext/support_reports
+│   ├── Warranty  →  https://docs.frappe.io/erpnext/warranty
+│   ├── Warranty Claim  →  https://docs.frappe.io/erpnext/warranty-claim
+│   ├── Issue  →  https://docs.frappe.io/erpnext/issue
+│   ├── Issue Type  →  https://docs.frappe.io/erpnext/issue-type-and-priority
+│   ├── Maintenance  →  https://docs.frappe.io/erpnext/maintenance
+│   ├── Maintenance Visit  →  https://docs.frappe.io/erpnext/maintenance-visit
+│   ├── Maintenance Schedule  →  https://docs.frappe.io/erpnext/maintenance-schedule
+│   └── Help Articles
+│       └── Automating Issue Assignments in ERPNext  →  https://docs.frappe.io/erpnext/automating-issue-assignments-to-support-team-in-erpnext
+├── Data Model
+│   ├── DocType
+│   │   ├── DocType  →  https://docs.frappe.io/erpnext/doctype
+│   │   ├── Naming Series  →  https://docs.frappe.io/erpnext/naming-series
+│   │   ├── Document Naming Settings  →  https://docs.frappe.io/erpnext/document-naming-settings
+│   │   └── Document Naming Rule  →  https://docs.frappe.io/erpnext/document-naming
+│   ├── Field Types
+│   │   ├── Field Types  →  https://docs.frappe.io/erpnext/field-types
+│   │   ├── Geolocation Field  →  https://docs.frappe.io/erpnext/geolocation-field
+│   │   ├── Table MultiSelect Field  →  https://docs.frappe.io/erpnext/table-multiselect-field
+│   │   ├── Dynamic Link Fields  →  https://docs.frappe.io/erpnext/dynamic-link-fields
+│   │   ├── Signature Field  →  https://docs.frappe.io/erpnext/electronic-signature
+│   │   └── Creating Custom Link Field  →  https://docs.frappe.io/erpnext/creating-custom-link-field
+│   ├── Working with Documents
+│   │   ├── Document Versioning  →  https://docs.frappe.io/erpnext/document-versioning
+│   │   ├── Renaming Documents  →  https://docs.frappe.io/erpnext/renaming-documents
+│   │   ├── Duplicate Records  →  https://docs.frappe.io/erpnext/duplicate-record
+│   │   ├── Edit Submitted Document  →  https://docs.frappe.io/erpnext/edit-submitted-document
+│   │   ├── Delete Submitted Document  →  https://docs.frappe.io/erpnext/delete-submitted-document
+│   │   ├── Deleting and Restoring Documents  →  https://docs.frappe.io/erpnext/restore-deleted-erpnext
+│   │   ├── Restore Deleted Documents  →  https://docs.frappe.io/erpnext/how-to-restore-deleted-documents-in-erpnext
+│   │   ├── Copy Pasting Multiple Records From Excel  →  https://docs.frappe.io/erpnext/copy-pasting-multiple-records-from-excel
+│   │   ├── Checking Link Between Documents  →  https://docs.frappe.io/erpnext/check-link-between-documents
+│   │   ├── Manage Tree Structure Masters  →  https://docs.frappe.io/erpnext/managing-tree-structure-masters
+│   │   └── Tree Master Renaming  →  https://docs.frappe.io/erpnext/tree-master-renaming
+│   └── Help Articles
+│       ├── Set Current Value for Naming Series  →  https://docs.frappe.io/erpnext/naming-series-current-value
+│       └── Company-wise Naming Series  →  https://docs.frappe.io/erpnext/company-wise-naming-series
+├── Customization
+│   ├── Custom Field  →  https://docs.frappe.io/erpnext/custom-field
+│   ├── Customize Form  →  https://docs.frappe.io/erpnext/customize-form
+│   ├── Document Title  →  https://docs.frappe.io/erpnext/document-title
+│   ├── Customizing Workspace  →  https://docs.frappe.io/erpnext/workspace
+│   ├── Customizing Module Visibility  →  https://docs.frappe.io/erpnext/customizing-module-visibility
+│   ├── Set default values for any field  →  https://docs.frappe.io/erpnext/setting-default-values-for-any-field-in-erpnext
+│   ├── Fetching Data from a Document  →  https://docs.frappe.io/erpnext/fetching-data-from-a-document
+│   ├── Fetching data from a linked master  →  https://docs.frappe.io/erpnext/how-to-add-master-link-and-fetch-data-from-the-same
+│   ├── Data Visibility in Child Tables  →  https://docs.frappe.io/erpnext/customizing-data-visibility-in-child-table
+│   ├── Sorting Order in List View  →  https://docs.frappe.io/erpnext/customizing-sorting-order-in-the-list-view
+│   ├── Search Record by Specific Field  →  https://docs.frappe.io/erpnext/search-record-by-specific-field
+│   ├── Disable Rounded Total  →  https://docs.frappe.io/erpnext/disable-rounded-total
+│   ├── Document Title with multiple fields  →  https://docs.frappe.io/erpnext/document-title-with-multiple-fields
+│   ├── Edit a Field after Submission  →  https://docs.frappe.io/erpnext/editing-a-field-after-submission
+│   ├── Maximum Number of Fields in a Form  →  https://docs.frappe.io/erpnext/maximum-number-of-fields-in-a-form
+│   └── Custom Scripts
+│       ├── Client Scripts  →  https://docs.frappe.io/erpnext/client-scripts
+│       ├── Filter Options in Select Field  →  https://docs.frappe.io/erpnext/filter-options-in-select-field
+│       ├── Fetch value in a child table field from Master  →  https://docs.frappe.io/erpnext/fetch%20value%20in%20child%20table%20field
+│       ├── Fetching Values From Master  →  https://docs.frappe.io/erpnext/fetch-values-from-master
+│       ├── Fetch the entire address text on a custom field  →  https://docs.frappe.io/erpnext/fetch-the-entire-address-text-on-a-custom-field
+│       └── Generate Item Code Based On Custom Logic  →  https://docs.frappe.io/erpnext/generate-item-code-based-on-custom-logic
+├── Configurations
+│   ├── Printing
+│   │   ├── Printing  →  https://docs.frappe.io/erpnext/printing
+│   │   ├── Print Format  →  https://docs.frappe.io/erpnext/print-format
+│   │   ├── Print Format Builder  →  https://docs.frappe.io/erpnext/print-format-builder
+│   │   ├── Print Settings  →  https://docs.frappe.io/erpnext/print-settings
+│   │   ├── Print Style  →  https://docs.frappe.io/erpnext/print-style
+│   │   ├── Printing and Branding  →  https://docs.frappe.io/erpnext/print
+│   │   ├── Letter Head  →  https://docs.frappe.io/erpnext/letter-head
+│   │   ├── Print Headings  →  https://docs.frappe.io/erpnext/print-headings
+│   │   ├── Cheque Print Template  →  https://docs.frappe.io/erpnext/cheque-print-template
+│   │   ├── Raw Printing  →  https://docs.frappe.io/erpnext/raw-printing
+│   │   ├── Customize Print Format  →  https://docs.frappe.io/erpnext/records-print-format
+│   │   ├── Custom Translations in Print Formats  →  https://docs.frappe.io/erpnext/custom-translations
+│   │   └── Help Articles
+│   │       ├── Add/Remove Fields from Print Format  →  https://docs.frappe.io/erpnext/add-remove-fields-from-print-format
+│   │       ├── Customize tables within your Print Format Builder  →  https://docs.frappe.io/erpnext/customise-your-items-tables-within-your-print-format-builder
+│   │       ├── Customizing Field Visibility in Print Format  →  https://docs.frappe.io/erpnext/making-fields-visible-in-print-format
+│   │       ├── Remove Description in Print Format  →  https://docs.frappe.io/erpnext/removing-description-removed-item-code-and-name
+│   │       ├── Remove Link at the Bottom of the Print Page  →  https://docs.frappe.io/erpnext/remove-link-at-the-bottom-of-the-print-page
+│   │       ├── Print "Centavo" in Words for USD  →  https://docs.frappe.io/erpnext/centavo-being-printed-in-words-for-usd
+│   │       └── Fetch child table values using Jinja tags  →  https://docs.frappe.io/erpnext/fetch-child-table-values-using-jinja-tags
+│   ├── Reporting
+│   │   ├── Using Prepared Report  →  https://docs.frappe.io/erpnext/prepared-report
+│   │   ├── Making Custom Reports  →  https://docs.frappe.io/erpnext/making-custom-reports
+│   │   ├── Deleting Custom Reports  →  https://docs.frappe.io/erpnext/deleting-custom-reports
+│   │   ├── Letter Head in the Report  →  https://docs.frappe.io/erpnext/letter-head-in-the-report
+│   │   ├── Add columns in Standard Report and Export  →  https://docs.frappe.io/erpnext/how-to-add-columns-in-the-standard-report-and-export
+│   │   └── Energy Point System  →  https://docs.frappe.io/erpnext/energy-point-system
+│   ├── Email & Notifications
+│   │   ├── Email Settings  →  https://docs.frappe.io/erpnext/email
+│   │   ├── Email Domain  →  https://docs.frappe.io/erpnext/email-domain
+│   │   ├── Email Account  →  https://docs.frappe.io/erpnext/email-account
+│   │   ├── Email Template  →  https://docs.frappe.io/erpnext/email-template
+│   │   ├── Email Digest  →  https://docs.frappe.io/erpnext/email-digest
+│   │   ├── Email Dropbox  →  https://docs.frappe.io/erpnext/email-dropbox
+│   │   ├── Email Inbox  →  https://docs.frappe.io/erpnext/email-inbox
+│   │   ├── Linking Emails to Documents  →  https://docs.frappe.io/erpnext/linking-emails-to-document
+│   │   ├── Sending Email from any Document  →  https://docs.frappe.io/erpnext/sending-email
+│   │   ├── Auto Email Reports  →  https://docs.frappe.io/erpnext/auto-email-reports
+│   │   ├── Notification  →  https://docs.frappe.io/erpnext/notifications
+│   │   ├── Document Follow  →  https://docs.frappe.io/erpnext/document-follow
+│   │   ├── SMS Settings  →  https://docs.frappe.io/erpnext/sms-setting
+│   │   └── Help Articles
+│   │       ├── Include Document Link in Notification Email  →  https://docs.frappe.io/erpnext/include-document-link-in-notification-email
+│   │       ├── Adding Attachments to Outgoing Messages  →  https://docs.frappe.io/erpnext/adding-attachments-to-outgoing-messages
+│   │       ├── Configuring A Reply-To Email Address  →  https://docs.frappe.io/erpnext/configuring-a-reply-to-email-address-in-erpnext
+│   │       ├── Setting up Sendgrid SMTP Email in ERPNext  →  https://docs.frappe.io/erpnext/setting-up-sendgrid-smtp-email-in-erpnext
+│   │       ├── Email Error in Sending or Receiving  →  https://docs.frappe.io/erpnext/email-error
+│   │       ├── What if Emails are not being received by the Recipients?  →  https://docs.frappe.io/erpnext/what-if-emails-are-not-being-received-by-the-recipients
+│   │       └── Sync DocTypes with Events Calendar  →  https://docs.frappe.io/erpnext/how-to-sync-doc-types-with-calendar
+│   ├── Workflows
+│   │   ├── Workflows  →  https://docs.frappe.io/erpnext/workflows
+│   │   ├── Workflow  →  https://docs.frappe.io/erpnext/workflow
+│   │   ├── Workflow State  →  https://docs.frappe.io/erpnext/workflow-state
+│   │   ├── Workflow Actions  →  https://docs.frappe.io/erpnext/workflow-actions
+│   │   ├── Workflow Transition Tasks  →  https://docs.frappe.io/erpnext/workflow-transition-tasks
+│   │   ├── Authorization Rule  →  https://docs.frappe.io/erpnext/authorization-rule
+│   │   └── Help Articles
+│   │       ├── Easy steps to setup Workflow  →  https://docs.frappe.io/erpnext/easy-steps-to-setup-workflow
+│   │       └── Setting Workflows on Masters  →  https://docs.frappe.io/erpnext/setting-workflows-on-masters
+│   └── Automation
+│       ├── Automation  →  https://docs.frappe.io/erpnext/automation
+│       ├── Assignment Rule  →  https://docs.frappe.io/erpnext/assignment-rule
+│       ├── Auto Repeat  →  https://docs.frappe.io/erpnext/auto-repeat
+│       └── Milestone Tracking  →  https://docs.frappe.io/erpnext/milestone-tracker
+├── Integrations
+│   ├── Integration Categories  →  https://docs.frappe.io/erpnext/erpnext_integration
+│   ├── Google Settings  →  https://docs.frappe.io/erpnext/google_settings
+│   ├── Setting up LDAP  →  https://docs.frappe.io/erpnext/ldap-integration
+│   ├── Google Calendar Integration  →  https://docs.frappe.io/erpnext/google_calendar
+│   ├── Setting up fairlogin  →  https://docs.frappe.io/erpnext/fairlogin-integration
+│   ├── Google Contacts Integration  →  https://docs.frappe.io/erpnext/google_contacts
+│   ├── Setting Up Dropbox Backups  →  https://docs.frappe.io/erpnext/dropbox-backup
+│   ├── Google Maps Integration  →  https://docs.frappe.io/erpnext/google_maps
+│   ├── Google Drive Integration  →  https://docs.frappe.io/erpnext/google_drive
+│   ├── Upload Backups to Amazon S3  →  https://docs.frappe.io/erpnext/aws_s3
+│   ├── Plaid Integration  →  https://docs.frappe.io/erpnext/plaid_integration
+│   ├── Shopify Integration  →  https://docs.frappe.io/erpnext/shopify_integration
+│   ├── WooCommerce Integration  →  https://docs.frappe.io/erpnext/woocommerce_integration
+│   ├── Amazon SP-API Integration  →  https://docs.frappe.io/erpnext/amazon_integration
+│   ├── Unicommerce Integration  →  https://docs.frappe.io/erpnext/unicommerce_integration
+│   ├── Zenoti Integration  →  https://docs.frappe.io/erpnext/zenoti_integration
+│   ├── ERPNext Shipping  →  https://docs.frappe.io/erpnext/erpnext_shipping
+│   ├── Setting up PayPal  →  https://docs.frappe.io/erpnext/paypal-integration
+│   ├── RazorPay Integration  →  https://docs.frappe.io/erpnext/razorpay-integration
+│   ├── Setting up GoCardless  →  https://docs.frappe.io/erpnext/gocardless-integration
+│   ├── Setting up Stripe  →  https://docs.frappe.io/erpnext/stripe-integration
+│   ├── Setting up Braintree  →  https://docs.frappe.io/erpnext/braintree-integration
+│   ├── Paytm Integration  →  https://docs.frappe.io/erpnext/paytm-integration
+│   ├── M-Pesa Integration  →  https://docs.frappe.io/erpnext/mpesa-integration
+│   ├── Exotel Integration  →  https://docs.frappe.io/erpnext/exotel_integration
+│   ├── DATEV Integration  →  https://docs.frappe.io/erpnext/datev-integration
+│   ├── Integrating ERPNext with other Applications  →  https://docs.frappe.io/erpnext/integrating-erpnext-with-other-applications
+│   └── ERPNext Chat with Raven  →  https://docs.frappe.io/erpnext/erpnext-chat-with-raven
+├── Regional
+│   ├── India Compliance  →  https://docs.frappe.io/erpnext/india-compliance-app
+│   ├── Regional  →  https://docs.frappe.io/erpnext/regional
+│   ├── Translations  →  https://docs.frappe.io/erpnext/translations
+│   ├── Requirements for France  →  https://docs.frappe.io/erpnext/france
+│   ├── Sales and Payment Transactions  →  https://docs.frappe.io/erpnext/local_overrides
+│   ├── Le Fichier des Écritures Comptables [FEC]  →  https://docs.frappe.io/erpnext/fichier_des_ecritures_comptables
+│   ├── Lower Deduction Certificate  →  https://docs.frappe.io/erpnext/lower-deduction-certificate
+│   ├── TDS Setup for India  →  https://docs.frappe.io/erpnext/tds-setup-india
+│   ├── Requirements for Italy  →  https://docs.frappe.io/erpnext/italy
+│   ├── Importing e-Invoice from Supplier  →  https://docs.frappe.io/erpnext/import-e-invoice
+│   ├── Requirements for United Arab Emirates  →  https://docs.frappe.io/erpnext/united_arab_emirates
+│   ├── UAE Regional Fields  →  https://docs.frappe.io/erpnext/UAE-regional-fields
+│   ├── UAE VAT 201 Report in ERPNext  →  https://docs.frappe.io/erpnext/uae-vat-201-report
+│   ├── VAT/EXCISE Tax Implementation for UAE/KSA  →  https://docs.frappe.io/erpnext/uae-vat-setup
+│   ├── Requirements for South Africa  →  https://docs.frappe.io/erpnext/south_africa
+│   ├── VAT Audit Report  →  https://docs.frappe.io/erpnext/vat_audit_report
+│   ├── KSA VAT Management and Reporting  →  https://docs.frappe.io/erpnext/simplified_ksa_vat_management_and_reporting
+│   └── Regional Chart of Accounts  →  https://docs.frappe.io/erpnext/regional-chart-of-accounts
+├── E-commerce
+│   ├── Set Up E-commerce  →  https://docs.frappe.io/erpnext/set_up_e_commerce
+│   ├── E Commerce Settings  →  https://docs.frappe.io/erpnext/e_commerce_settings
+│   ├── Website Item  →  https://docs.frappe.io/erpnext/website_item
+│   ├── Product Listing  →  https://docs.frappe.io/erpnext/product-listing
+│   ├── Item Group-wise Product Listing  →  https://docs.frappe.io/erpnext/item_group_wise_product_listing
+│   ├── Shopping Cart  →  https://docs.frappe.io/erpnext/shopping-cart
+│   ├── Shop by Category  →  https://docs.frappe.io/erpnext/shop_by_category
+│   ├── Coupon Code  →  https://docs.frappe.io/erpnext/coupon-code
+│   ├── Wishlist  →  https://docs.frappe.io/erpnext/wishlist
+│   ├── Reviews and Ratings  →  https://docs.frappe.io/erpnext/reviews_and_rating
+│   ├── E-commerce Search  →  https://docs.frappe.io/erpnext/e_commerce_search
+│   ├── Installing RediSearch to enable fast E-commerce Search  →  https://docs.frappe.io/erpnext/installing_redisearch_to_enable_super_fast_e_commerce_search
+│   ├── Store Landing Page  →  https://docs.frappe.io/erpnext/store-landing-page
+│   └── E-commerce Integrations for ERPNext  →  https://docs.frappe.io/erpnext/e-commerce-integrations-for-erpnext
+├── Website
+│   ├── Website Setup  →  https://docs.frappe.io/erpnext/website
+│   ├── Website Theme  →  https://docs.frappe.io/erpnext/website-theme
+│   ├── Website Settings  →  https://docs.frappe.io/erpnext/website-settings
+│   ├── Homepage  →  https://docs.frappe.io/erpnext/homepage
+│   ├── Website Components  →  https://docs.frappe.io/erpnext/website-components
+│   ├── Web Page  →  https://docs.frappe.io/erpnext/web-page
+│   ├── Web Page Builder  →  https://docs.frappe.io/erpnext/web-page-builder
+│   ├── Web Forms  →  https://docs.frappe.io/erpnext/web-form
+│   ├── Website Route Meta  →  https://docs.frappe.io/erpnext/website-route-meta
+│   ├── Blogs  →  https://docs.frappe.io/erpnext/blogs
+│   ├── Blog Post  →  https://docs.frappe.io/erpnext/blog-post
+│   ├── Portal Login  →  https://docs.frappe.io/erpnext/portal-login
+│   └── Help Articles
+│       ├── Disable Signup on ERPNext Website  →  https://docs.frappe.io/erpnext/disable-signup
+│       ├── Website Home Page  →  https://docs.frappe.io/erpnext/website-home-page
+│       ├── Website Banner Resizing  →  https://docs.frappe.io/erpnext/website-banner
+│       ├── 3 Step SEO for your ERPNext Website  →  https://docs.frappe.io/erpnext/how-to-setup-seo-for-your-website-on-erpnext
+│       ├── 2 Step 301 Redirect in your ERPNext Website  →  https://docs.frappe.io/erpnext/2-step-301-redirect-in-your-erpnext-website
+│       └── Feedback Request Using a Web Form  →  https://docs.frappe.io/erpnext/feedback-request-using-web-form
+├── Industry
+│   ├── Healthcare Module in ERPNext  →  https://docs.frappe.io/erpnext/frappe-healthcare
+│   ├── ERPNext for Service Organization  →  https://docs.frappe.io/erpnext/erpnext-for-services-organization
+│   ├── Non-profit Module in ERPNext  →  https://docs.frappe.io/erpnext/non-profit
+│   ├── Education Module in ERPNext  →  https://docs.frappe.io/erpnext/education-module-in-erpnext
+│   └── Agriculture Module in ERPNext  →  https://docs.frappe.io/erpnext/agriculture-module-in-erpnext
+├── Help Articles
+│   ├── Help Articles Index  →  https://docs.frappe.io/erpnext/help-articles
+│   ├── Report Showing Multiple Rows for One Document  →  https://docs.frappe.io/erpnext/report-showing-multiple-rows-for-one-document
+│   ├── Document Naming for Avoiding tabSeries Issues  →  https://docs.frappe.io/erpnext/document-naming-for-avoiding-tab-series-issues
+│   ├── Why does Stock Reconciliation show a wrong difference amount or not match the General Ledger?  →  https://docs.frappe.io/erpnext/why-does-my-stock-reconciliation-show-a-wrong-difference-amount-or-not-match-the-general-ledger
+│   └── Why are UOM and item details not filled in when I add an item to a Material Request  →  https://docs.frappe.io/erpnext/why-are-uom-and-item-details-not-filled-in-when-i-add-an-item-to-a-material-request
+└── Stock Entry or Stock Reconciliation timed out  →  https://docs.frappe.io/erpnext/stock-entry-or-stock-reconciliation-timed-out-with-many-items
+
+
+Frappe HR Documentation  (178 unique pages)
+https://docs.frappe.io/hr
+├── Introduction
+│   ├── Frappe HR  →  https://docs.frappe.io/hr/introduction
+│   └── Videos  →  https://docs.frappe.io/hr/videos
+├── Frappe HR Mobile
+│   ├── Mobile App Installation  →  https://docs.frappe.io/hr/mobile-app-installation
+│   ├── Push Notification  →  https://docs.frappe.io/hr/push-notification
+│   └── Help Articles
+│       ├── Why are salary slips not showing in the Frappe HR mobile app?  →  https://docs.frappe.io/hr/frappe-hr-mobile/help-articles/why-are-salary-slips-not-showing-in-the-frappe-hr-mobile-app
+│       └── Why are Custom Fields not visible in the Frappe HR Mobile App?  →  https://docs.frappe.io/hr/frappe-hr-mobile/help-articles/why-dont-my-custom-fields-show-in-the-frappe-hr-mobile-app
+├── Organization Management
+│   ├── Employee  →  https://docs.frappe.io/hr/employee
+│   ├── Employment Type  →  https://docs.frappe.io/hr/employment-type
+│   ├── Branch  →  https://docs.frappe.io/hr/branch
+│   ├── Department  →  https://docs.frappe.io/hr/department
+│   ├── Designation  →  https://docs.frappe.io/hr/designation
+│   ├── Employee Grade  →  https://docs.frappe.io/hr/employee-grade
+│   ├── Employee Group  →  https://docs.frappe.io/hr/employee-group
+│   ├── Employee Health Insurance  →  https://docs.frappe.io/hr/employee-health-insurance
+│   ├── Organizational Chart  →  https://docs.frappe.io/hr/organizational-chart
+│   └── Help Articles
+│       ├── How do I set up, change or rename Employee IDs?  →  https://docs.frappe.io/hr/organization-management/help-articles/how-do-i-set-up-change-or-rename-employee-ids
+│       ├── What happens to the user account when I change an employee's status?  →  https://docs.frappe.io/hr/organization-management/help-articles/what-happens-to-the-user-account-when-i-change-an-employees-status
+│       ├── Where is the Holiday List field on the Employee form in v16?  →  https://docs.frappe.io/hr/organization-management/help-articles/where-is-the-holiday-list-field-on-the-employee-form-in-v16
+│       └── Why aren't Birthday and Work Anniversary reminders sent to all Employees?  →  https://docs.frappe.io/hr/organization-management/help-articles/why-are-birthday-and-work-anniversary-reminders-not-sent-to-everyone
+├── Attendance
+│   ├── Attendance  →  https://docs.frappe.io/hr/attendance
+│   ├── Employee Attendance Tool  →  https://docs.frappe.io/hr/employee-attendance-tool
+│   ├── Attendance Request  →  https://docs.frappe.io/hr/attendance-request
+│   ├── Upload Attendance  →  https://docs.frappe.io/hr/upload-attendance
+│   ├── Employee Checkin  →  https://docs.frappe.io/hr/employee-checkin
+│   ├── Auto Attendance  →  https://docs.frappe.io/hr/auto-attendance
+│   └── Integrating Frappe HR With Biometric Attendance Devices  →  https://docs.frappe.io/hr/integrating-frappe-hr-with-biometric-attendance-devices
+├── Shift Management
+│   ├── Shift Management  →  https://docs.frappe.io/hr/shift-management
+│   ├── Shift Type  →  https://docs.frappe.io/hr/shift-type
+│   ├── Shift Location  →  https://docs.frappe.io/hr/shift-location
+│   ├── Shift Request  →  https://docs.frappe.io/hr/shift-request
+│   ├── Shift Assignment  →  https://docs.frappe.io/hr/shift-assignment
+│   ├── Shift Schedule  →  https://docs.frappe.io/hr/shift-schedule
+│   ├── Shift Schedule Assignment  →  https://docs.frappe.io/hr/shift-schedule-assignment
+│   ├── Shift Assignment Tool  →  https://docs.frappe.io/hr/shift-assignment-tool
+│   ├── Roster  →  https://docs.frappe.io/hr/roster
+│   └── Help Articles
+│       └── Why do my Shift Assignments keep turning Inactive?  →  https://docs.frappe.io/hr/shift-management/help-articles/why-do-my-shift-assignments-keep-turning-inactive
+├── Leave Management
+│   ├── Leaves  →  https://docs.frappe.io/hr/leaves
+│   ├── Leave Adjustment  →  https://docs.frappe.io/hr/hr/leave-management/leave-adjustment
+│   ├── Holiday List  →  https://docs.frappe.io/hr/holiday-list
+│   ├── Holiday List Assignment  →  https://docs.frappe.io/hr/hr/leave-management/holiday-list-assignment
+│   ├── Leave Type  →  https://docs.frappe.io/hr/leave-type
+│   ├── Leave Period  →  https://docs.frappe.io/hr/leave-period
+│   ├── Leave Policy  →  https://docs.frappe.io/hr/leave-policy
+│   ├── Leave Policy Assignment  →  https://docs.frappe.io/hr/leave-policy-assignment
+│   ├── Leave Control Panel  →  https://docs.frappe.io/hr/leave-control-panel
+│   ├── Leave Application  →  https://docs.frappe.io/hr/leave-application
+│   ├── Compensatory Leave Request  →  https://docs.frappe.io/hr/compensatory-leave-request
+│   ├── Leave Encashment  →  https://docs.frappe.io/hr/leave-encashment
+│   ├── Leave Block List  →  https://docs.frappe.io/hr/leave-block-list
+│   ├── Leave Allocation  →  https://docs.frappe.io/hr/leave-allocation
+│   ├── Earned Leaves  →  https://docs.frappe.io/hr/earned-leaves
+│   ├── Leave Ledger Entry  →  https://docs.frappe.io/hr/leave-ledger-entry
+│   ├── Leave Ledger Report  →  https://docs.frappe.io/hr/leave-ledger-report
+│   └── Help Articles
+│       ├── Setting Employee Wise Leave Approver  →  https://docs.frappe.io/hr/leave-management/help-articles/setting-employee-wise-leave-approver
+│       ├── How to Sanction Leave Encashment Amount in Salary Slip  →  https://docs.frappe.io/hr/leave-management/help-articles/how-to-sanction-leave-encashment-amount-in-salary-slip
+│       ├── Leave Calculation in Salary Slip  →  https://docs.frappe.io/hr/leave-management/help-articles/leave-calculation-in-salary-slip
+│       ├── Leave Policy Assignment and Allocation  →  https://docs.frappe.io/hr/leave-management/help-articles/leave-policy-assignment-and-allocation
+│       ├── Half Day Leave and Attendance  →  https://docs.frappe.io/hr/leave-management/help-articles/half-day-leave-and-attendance
+│       ├── How do I stop approvers from approving their own leave?  →  https://docs.frappe.io/hr/leave-management/help-articles/how-do-i-stop-approvers-from-approving-their-own-leave
+│       ├── Why is the Leave Type list empty in a Leave Application?  →  https://docs.frappe.io/hr/leave-management/help-articles/why-is-the-leave-type-list-empty-in-my-leave-application
+│       ├── Why does my Leave Application ask for a Holiday List Assignment?  →  https://docs.frappe.io/hr/leave-management/help-articles/why-does-my-leave-application-ask-for-a-holiday-list-assignment
+│       ├── How to edit a submitted Leave Policy or Leave Policy Assignment?  →  https://docs.frappe.io/hr/leave-management/help-articles/how-do-i-edit-a-leave-policy-or-leave-policy-assignment-after-submitting-it
+│       └── How to Configure Leave Carry Forward and Expiry?  →  https://docs.frappe.io/hr/leave-management/help-articles/how-do-i-set-up-carry-forward-and-expiry-of-unused-leave
+├── Performance
+│   ├── Appraisal Template  →  https://docs.frappe.io/hr/appraisal-template
+│   ├── Appraisal Cycle  →  https://docs.frappe.io/hr/appraisal-cycle
+│   ├── Appraisal  →  https://docs.frappe.io/hr/appraisal
+│   ├── Employee Performance Feedback  →  https://docs.frappe.io/hr/employee-performance-feedback
+│   ├── Goal  →  https://docs.frappe.io/hr/goal
+│   └── Appraisal Overview Report  →  https://docs.frappe.io/hr/appraisal-overview-report
+├── Travel and Expense Claim
+│   ├── Employee Advance  →  https://docs.frappe.io/hr/employee-advance
+│   ├── Expense Claim  →  https://docs.frappe.io/hr/expense-claim
+│   ├── Multi Currency Advance & Claim  →  https://docs.frappe.io/hr/multicurrency-employee-advance-expense-claim
+│   └── Travel Request  →  https://docs.frappe.io/hr/travel-request
+├── Recruitment
+│   ├── Recruitment  →  https://docs.frappe.io/hr/recruitment
+│   ├── Staffing Plan  →  https://docs.frappe.io/hr/staffing-plan
+│   ├── Job Requisition  →  https://docs.frappe.io/hr/job-requisition
+│   ├── Job Opening  →  https://docs.frappe.io/hr/job-opening
+│   ├── Job Portal  →  https://docs.frappe.io/hr/job-portal
+│   ├── Job Applicant  →  https://docs.frappe.io/hr/job-applicant
+│   ├── Interview Management  →  https://docs.frappe.io/hr/interview-management
+│   ├── Interview Type  →  https://docs.frappe.io/hr/interview-type
+│   ├── Interview Round  →  https://docs.frappe.io/hr/interview-round
+│   ├── Interview  →  https://docs.frappe.io/hr/interview
+│   ├── Interview Feedback  →  https://docs.frappe.io/hr/interview-feedback
+│   ├── Job Offer  →  https://docs.frappe.io/hr/job-offer
+│   ├── Appointment Letter  →  https://docs.frappe.io/hr/appointment-letter
+│   ├── Employee Referral  →  https://docs.frappe.io/hr/employee-referral
+│   └── Help Articles
+│       └── How do I post Job Openings to LinkedIn or Indeed?  →  https://docs.frappe.io/hr/recruitment/help-articles/how-do-i-post-job-openings-to-linkedin-or-indeed
+├── Training
+│   ├── Training Program  →  https://docs.frappe.io/hr/training-program
+│   ├── Training Event  →  https://docs.frappe.io/hr/training-event
+│   ├── Training Result  →  https://docs.frappe.io/hr/training-result
+│   └── Training Feedback  →  https://docs.frappe.io/hr/training-feedback
+├── Employee Lifecycle
+│   ├── Employee Lifecycle Management  →  https://docs.frappe.io/hr/employee-lifecycle-management
+│   ├── Employee Onboarding  →  https://docs.frappe.io/hr/employee-onboarding
+│   ├── Employee Promotion  →  https://docs.frappe.io/hr/employee-promotion
+│   ├── Employee Separation  →  https://docs.frappe.io/hr/employee-separation
+│   ├── Employee Transfer  →  https://docs.frappe.io/hr/employee-transfer
+│   ├── Employee Skill Map  →  https://docs.frappe.io/hr/employee-skill-map
+│   ├── Exit Interview  →  https://docs.frappe.io/hr/exit-interview
+│   └── Full and Final Statement  →  https://docs.frappe.io/hr/full-and-final-statement
+├── Fleet Management
+│   ├── Fleet Management  →  https://docs.frappe.io/hr/fleet-management
+│   ├── Vehicle  →  https://docs.frappe.io/hr/vehicle
+│   └── Vehicle Log  →  https://docs.frappe.io/hr/vehicle-log
+├── Salary Payouts
+│   ├── Payroll Setup  →  https://docs.frappe.io/hr/payroll-setup
+│   ├── Payroll Management  →  https://docs.frappe.io/hr/payroll-management
+│   ├── Payroll Period  →  https://docs.frappe.io/hr/payroll-period
+│   ├── Income Tax Slab  →  https://docs.frappe.io/hr/income-tax-slab
+│   ├── Salary Component  →  https://docs.frappe.io/hr/salary-component
+│   ├── Salary Structure  →  https://docs.frappe.io/hr/salary-structure
+│   ├── Salary Structure Assignment  →  https://docs.frappe.io/hr/salary-structure-assignment
+│   ├── Salary Structure Assignment Tool  →  https://docs.frappe.io/hr/salary-structure-assignment-tool
+│   ├── Salary Slip  →  https://docs.frappe.io/hr/salary-slip
+│   ├── Payroll Entry  →  https://docs.frappe.io/hr/payroll-entry
+│   ├── Additional Salary  →  https://docs.frappe.io/hr/additional-salary
+│   ├── Retention Bonus  →  https://docs.frappe.io/hr/retention-bonus
+│   ├── Employee Incentive  →  https://docs.frappe.io/hr/employee-incentive
+│   └── Help Articles
+│       ├── Can I run more than one salary slip or payroll entry in a month?  →  https://docs.frappe.io/hr/salary-payouts/help-articles/can-i-run-more-than-one-salary-slip-or-payroll-entry-in-a-month
+│       ├── How do I cancel or delete a Payroll Entry?  →  https://docs.frappe.io/hr/salary-payouts/help-articles/how-do-i-cancel-or-delete-a-payroll-entry
+│       ├── How to write a Formula and Condition for a Salary Component  →  https://docs.frappe.io/hr/salary-payouts/help-articles/how-do-i-write-formulas-for-slab-based-tax-seniority-and-other-salary-components
+│       ├── Why are Statistical Salary Components included in payroll accounting entries?  →  https://docs.frappe.io/hr/salary-payouts/help-articles/why-are-statistical-salary-components-showing-in-payroll-accounting-entries
+│       └── Why doesn't Payroll Entry fetch all Employees?  →  https://docs.frappe.io/hr/salary-payouts/help-articles/why-doesnt-payroll-entry-fetch-all-my-employees
+├── Employee Tax and Benefits
+│   ├── Setting Up Income Tax Deduction  →  https://docs.frappe.io/hr/setting-up-income-tax-deduction
+│   ├── Employee Tax Exemption Declaration  →  https://docs.frappe.io/hr/employee-tax-exemption-declaration
+│   ├── Employee Tax Exemption Proof Submission  →  https://docs.frappe.io/hr/employee-tax-exemption-proof-submission
+│   ├── Employee Other Income  →  https://docs.frappe.io/hr/employee-other-income
+│   ├── Employee Benefit Application  →  https://docs.frappe.io/hr/employee-benefit-application
+│   └── Employee Benefit Claim  →  https://docs.frappe.io/hr/employee-benefit-claim
+├── Gratuity
+│   ├── Gratuity  →  https://docs.frappe.io/hr/gratuity
+│   └── Gratuity Rule  →  https://docs.frappe.io/hr/gratuity-rule
+├── Loans
+│   ├── Loan Type  →  https://docs.frappe.io/hr/loan-type
+│   ├── Loan Application  →  https://docs.frappe.io/hr/loan-application
+│   └── Loan  →  https://docs.frappe.io/hr/loan
+├── Overtime
+│   └── Overtime  →  https://docs.frappe.io/hr/overtime
+├── Flexible Benefits
+│   └── Flexible Benefits  →  https://docs.frappe.io/hr/employee-flexible-benefits
+├── Payroll Correction
+│   └── Payroll Correction  →  https://docs.frappe.io/hr/payroll-correction
+├── Arrears
+│   └── Arrears  →  https://docs.frappe.io/hr/arrears
+├── Setup
+│   ├── Human Resource Setup  →  https://docs.frappe.io/hr/human-resource-setup
+│   ├── HR Settings  →  https://docs.frappe.io/hr/hr-settings
+│   ├── Payroll Settings  →  https://docs.frappe.io/hr/payroll-settings
+│   └── Daily Work Summary Group  →  https://docs.frappe.io/hr/daily-work-summary-group
+├── Reports
+│   ├── Human Resources Reports  →  https://docs.frappe.io/hr/human-resources-reports
+│   ├── Project Profitability Report  →  https://docs.frappe.io/hr/project-profitability-report
+│   ├── Employee CTC Break-Up  →  https://docs.frappe.io/hr/reports/employee-ctc-break-up
+│   ├── Income Tax Computation  →  https://docs.frappe.io/hr/reports/income-tax-computation-report
+│   ├── Income Tax Deductions  →  https://docs.frappe.io/hr/reports/income-tax-deductions
+│   ├── Employee Advance Summary  →  https://docs.frappe.io/hr/reports/employee-advance-summary
+│   ├── Recruitment Analytics  →  https://docs.frappe.io/hr/reports/recruitment-analytics
+│   ├── Employee Analytics  →  https://docs.frappe.io/hr/reports/employee-analytics
+│   ├── Employee Hours Utilization Based On Timesheet  →  https://docs.frappe.io/hr/reports/employee-hours-utilization-based-on-timesheet
+│   ├── Employee Leave Balance Summary  →  https://docs.frappe.io/hr/reports/employee-leave-balance-summary
+│   ├── Salary Payments Based On Payment Mode  →  https://docs.frappe.io/hr/reports/salary-payments-based-on-payment-mode
+│   ├── Salary Payments via ECS  →  https://docs.frappe.io/hr/reports/salary-payments-via-ecs
+│   └── Employee Information  →  https://docs.frappe.io/hr/reports/employee-information
+├── HR Articles
+│   ├── User Permission based on Hierarchy  →  https://docs.frappe.io/hr/user-permission-based-on-hierarchy
+│   ├── Setting Employee-wise Leave Approver  →  https://docs.frappe.io/hr/setting-employee-wise-leave-approver
+│   ├── Department-wise Leave Approval in ERPNext  →  https://docs.frappe.io/hr/department-wise-leave-approval-in-erpnext
+│   ├── Using Auto Attendance  →  https://docs.frappe.io/hr/using-auto-attendance
+│   ├── Configuring Earned Leave  →  https://docs.frappe.io/hr/configuring-earned-leave
+│   ├── Leave Calculation In Salary Slip  →  https://docs.frappe.io/hr/leave-calculation-in-salary-slip
+│   ├── How to encash unused leaves using Salary Slips  →  https://docs.frappe.io/hr/how-to-encash-unused-leaves-using-salary-slips
+│   └── Leave allocation after Compensatory Leave Request  →  https://docs.frappe.io/hr/leave-allocation-after-compensatory-leave-request
+├── Payroll Articles
+│   ├── How to process Payroll in Frappe HR  →  https://docs.frappe.io/hr/how-to-process-payroll-in-frappehr
+│   ├── Salary Structure and Payroll  →  https://docs.frappe.io/hr/salary-structure-and-payroll
+│   ├── Income Tax Calculation in Frappe HR  →  https://docs.frappe.io/hr/income-tax-calculation-in-frappehr
+│   ├── Create Payroll Entry with Timesheets  →  https://docs.frappe.io/hr/create-payroll-entry-with-timesheets
+│   ├── Working Days Calculation in the Salary Slip  →  https://docs.frappe.io/hr/working-days-calculation-in-the-salary-slip
+│   ├── Setting Flexible Benefits against a Benefit Claim  →  https://docs.frappe.io/hr/setting-flexible-benefits-against-a-benefit-claim
+│   └── Make Bank Entry from Payroll Entry  →  https://docs.frappe.io/hr/payroll-articles/make-bank-entry-from-payroll-entry
+└── India Payroll
+    ├── Introduction  →  https://docs.frappe.io/hr/india-payroll/introduction
+    ├── Professional Tax  →  https://docs.frappe.io/hr/india-payroll/professional-tax
+    ├── Employee State Insurance  →  https://docs.frappe.io/hr/india-payroll/employee-state-insurance
+    ├── Labour Welfare Fund (LWF)  →  https://docs.frappe.io/hr/india-payroll/labour-welfare-fund
+    ├── Employee Provident Fund (EPF)  →  https://docs.frappe.io/hr/india-payroll/employee-provident-fund
+    ├── Tax Regime Selector  →  https://docs.frappe.io/hr/india-payroll/tax-regime-selector
+    ├── Reports  →  https://docs.frappe.io/hr/india-payroll/reports
+    ├── Multi-Company Settings  →  https://docs.frappe.io/hr/india-payroll/multi-company-settings
+    ├── TDS Filing  →  https://docs.frappe.io/hr/india-payroll/tds-filing
+    └── Syncing TDS Challans  →  https://docs.frappe.io/hr/india-payroll/syncing-tds-challans
+
+
+ERPNext Website: Modules, Industries & Company Pages  (53 unique pages)
+https://frappe.io/erpnext
+├── Home  →  https://frappe.io/erpnext
+├── Modules
+│   ├── Accounting  →  https://frappe.io/erpnext/open-source-accounting
+│   ├── Procurement  →  https://frappe.io/erpnext/open-source-procurement
+│   ├── Sales  →  https://frappe.io/erpnext/open-source-sales-invoicing
+│   ├── CRM  →  https://frappe.io/erpnext/open-source-crm
+│   ├── Stock  →  https://frappe.io/erpnext/open-source-inventory-management-system
+│   ├── Manufacturing  →  https://frappe.io/erpnext/open-source-manufacturing-erp-software
+│   ├── Projects  →  https://frappe.io/erpnext/open-source-project-management-software
+│   ├── Assets  →  https://frappe.io/erpnext/open-source-asset-management-software
+│   ├── Point of Sale  →  https://frappe.io/erpnext/open-source-pos-software
+│   ├── Quality  →  https://frappe.io/erpnext/open-source-quality-management-software
+│   ├── Support  →  https://frappe.io/erpnext/open-source-saas-help-desk-software
+│   ├── HR & Payroll  →  https://frappe.io/hr
+│   └── No-Code Builder  →  https://frappe.io/erpnext/framework
+├── Industry
+│   ├── Industry List (all industries)  →  https://frappe.io/erpnext/industry
+│   ├── Manufacturing  →  https://frappe.io/erpnext/for-manufacturing-industry
+│   ├── Trading & Distribution  →  https://frappe.io/erpnext/for-trading-and-distribution
+│   ├── Retail  →  https://frappe.io/erpnext/for-retail
+│   ├── Engineering & Construction (EPC)  →  https://frappe.io/erpnext/for-EPC-engineering-contruction
+│   ├── E-commerce  →  https://frappe.io/erpnext/for-ecommerce
+│   ├── Education  →  https://frappe.io/erpnext/for-education
+│   ├── Healthcare  →  https://frappe.io/erpnext/for-healthcare
+│   ├── Professional Services  →  https://frappe.io/erpnext/for-services
+│   ├── Financial Services  →  https://frappe.io/erpnext/for-financial-services
+│   └── Non-profit  →  https://frappe.io/erpnext/for-non-profits
+├── Pricing  →  https://frappe.io/erpnext/pricing
+├── Company
+│   ├── Customers  →  https://frappe.io/stories
+│   ├── Partners  →  https://frappe.io/partners
+│   ├── Blog  →  https://frappe.io/blog?category=erpnext
+│   ├── Contact us  →  https://frappe.io/contact
+│   ├── About Frappe  →  https://frappe.io/about
+│   └── Terms  →  https://frappe.io/terms
+├── Services
+│   ├── Enterprise  →  https://frappe.io/erpnext/enterprise
+│   ├── Frappe Cloud  →  https://frappecloud.com
+│   ├── Frappe School  →  https://frappe.school
+│   └── Support  →  https://frappe.io/support
+├── Resources
+│   ├── GitHub  →  https://github.com/frappe/erpnext
+│   ├── Documentation  →  https://docs.frappe.io/erpnext
+│   ├── Forum  →  https://discuss.frappe.io
+│   ├── Events  →  https://frappe.io/events
+│   ├── Whitepapers  →  https://frappe.io/erpnext/whitepapers
+│   ├── Marketplace  →  https://frappecloud.com/marketplace
+│   └── Comparisons
+│       ├── Comparisons Overview  →  https://frappe.io/erpnext/comparisons
+│       ├── ERPNext vs. Odoo  →  https://frappe.io/erpnext/comparisons/erpnext-vs-odoo
+│       ├── ERPNext vs. SAP  →  https://frappe.io/erpnext/comparisons/erpnext-vs-sapb1
+│       ├── ERPNext vs. Zoho One  →  https://frappe.io/erpnext/comparisons/erpnext-vs-zoho
+│       ├── ERPNext vs. QuickBooks  →  https://frappe.io/erpnext/comparisons/erpnext-vs-quickbooks
+│       ├── ERPNext vs. Salesforce  →  https://frappe.io/erpnext/comparisons/erpnext-vs-salesforce
+│       └── ERPNext vs. NetSuite  →  https://frappe.io/erpnext/comparisons/erpnext-vs-netsuite
+└── Releases
+    ├── Version 16  →  https://frappe.io/erpnext/version-16
+    ├── Version 15  →  https://frappe.io/erpnext/version-15
+    ├── Version 14  →  https://frappe.io/erpnext/version-14
+    └── Version 13  →  https://frappe.io/erpnext/version-13
+
+
+TOTAL unique page URLs: 982
