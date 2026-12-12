@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="bg-gradient-to-b from-brand-50 via-page to-page">
       <div className="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:py-24">
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <h1 className="font-display text-[2.15rem] font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
             ERPNext implementation for clear, simple operations
           </h1>
@@ -35,7 +35,7 @@ export default function Hero() {
           <p className="mt-4 text-sm text-muted">No pressure. Just a conversation.</p>
         </div>
 
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <DashboardMock />
         </div>
       </div>

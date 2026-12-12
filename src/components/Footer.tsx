@@ -4,6 +4,7 @@ import { links } from "@/lib/links";
 import { modules } from "@/lib/modules";
 import { apps } from "@/lib/apps";
 import { moduleHref } from "@/lib/util";
+import HelperLink from "@/components/HelperLink";
 
 const col = "text-sm text-muted transition-colors hover:text-link";
 
@@ -55,6 +56,7 @@ export default function Footer() {
           <ul className="mt-3 space-y-2">
             {navLinks.map((l) => (<li key={l.href}><Link href={l.href} className={col}>{l.label}</Link></li>))}
             <li><Link href="/process" className={col}>Process</Link></li>
+            <li><HelperLink className={col} /></li>
             <li><Link href="/contact" className={col}>Contact</Link></li>
             <li><Link href="/legal" className={col}>Legal and privacy</Link></li>
             <li><a href="/divine-erp-solutions-brochure.pdf" className={col}>Brochure (PDF)</a></li>
