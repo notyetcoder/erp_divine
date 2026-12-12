@@ -2,10 +2,11 @@
 
 import Photo from "@/components/Photo";
 import { images } from "@/lib/images";
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CheckCircle2, Mail, MessageCircle } from "lucide-react";
 import { site } from "@/lib/site";
 import { track } from "@/lib/analytics";
+import { messageFor } from "@/lib/helper";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -13,6 +14,14 @@ export default function Contact() {
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [draft, setDraft] = useState("");
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+
+  // Arriving from the help popup: pre-fill the message (known ids only), unless they have typed already.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const text = messageFor(q.get("help"), q.get("a"));
+    if (text && messageRef.current && !messageRef.current.value) messageRef.current.value = text;
+  }, [status]);
 
   const whatsappUrl = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
     "Hello Divine ERP Solutions, I would like to talk about my business process."
@@ -189,6 +198,7 @@ export default function Contact() {
                 <textarea
                   id="message"
                   name="message"
+                  ref={messageRef}
                   rows={4}
                   maxLength={3000}
                   placeholder="What does your business do, and what would you like to improve?"

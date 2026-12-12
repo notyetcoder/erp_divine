@@ -172,3 +172,42 @@
     animation: none;
   }
 }
+
+/* The help popup: a soft spring-in for the card, and a gentle staggered fade for what is inside it */
+@keyframes helper-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes helper-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.helper-in {
+  animation: helper-in 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.helper-fade {
+  animation: helper-fade 0.45s ease-out both;
+  animation-delay: calc(var(--i, 0) * 50ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .helper-in,
+  .helper-fade {
+    animation: none;
+  }
+}

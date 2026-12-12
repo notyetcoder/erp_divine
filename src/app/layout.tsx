@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import Analytics from "@/components/Analytics";
+import HelpPopup from "@/components/HelpPopup";
 import { modules } from "@/lib/modules";
 import { apps } from "@/lib/apps";
 
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <FloatingWhatsApp />
+        <HelpPopup />
         <Analytics />
         <script
           type="application/ld+json"
