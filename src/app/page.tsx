@@ -2,12 +2,15 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import Hero from "@/components/Hero";
 import TrustStrip from "@/components/TrustStrip";
-import { ModuleGrid } from "@/components/ModuleGrid";
+import ModuleExplorer from "@/components/ModuleExplorer";
 import Paths from "@/components/Paths";
 import CtaBand from "@/components/CtaBand";
 import TrialCta from "@/components/TrialCta";
 import { LinkCard } from "@/components/Bits";
 import { apps } from "@/lib/apps";
+import { groups, modules } from "@/lib/modules";
+import { toExplorerData } from "@/lib/explorer";
+import { moduleHref } from "@/lib/util";
 
 export default function Home() {
   return (
@@ -44,11 +47,17 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-5">
             <div className="max-w-2xl">
               <h2 className="heading">Everything ERPNext can run</h2>
-              <p className="lead mt-5">Open any module to see what it covers, how a typical flow runs, and each of its features.</p>
+              <p className="lead mt-5">Pick a module to watch a sample document move through it, and see which other modules it works with.</p>
             </div>
             <div className="flex flex-wrap gap-3"><Link href="/resources/find-modules" data-track="home_quiz" className="btn-secondary !py-2 !text-sm">Not sure? Take the one-minute guide</Link><Link href="/products/erpnext/modules" data-track="home_all_modules" className="btn-quiet">See all modules <ArrowRight size={14} aria-hidden="true" className="ml-1.5" /></Link></div>
           </div>
-          <div className="mt-12"><ModuleGrid /></div>
+          <div className="mt-12"><ModuleExplorer modules={toExplorerData(modules)} groups={[...groups]} /></div>
+          <nav aria-label="All ERPNext modules" className="mt-8">
+            <p className="text-sm font-semibold text-ink">Or go straight to a module</p>
+            <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {modules.map((m) => (<li key={m.slug}><Link href={moduleHref(m.slug)} className="text-muted transition-colors hover:text-link">{m.name}</Link></li>))}
+            </ul>
+          </nav>
         </div>
       </section>
 
