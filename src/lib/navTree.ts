@@ -34,6 +34,7 @@ export function productsTree(): NavNode[] {
         },
         { title: "India: GST and compliance", href: "/products/erpnext/india", children: indiaTopics.map((t) => ({ title: t.name, href: `/products/erpnext/india/${t.slug}` })) },
         { title: "Compare", href: "/products/erpnext/compare", children: compare.map((c) => ({ title: c.name, href: `/products/erpnext/compare/${c.slug}` })) },
+        { title: "How it fits together", href: "/products/erpnext/flow" },
         { title: "What it costs", href: "/products/erpnext/cost" },
         { title: "Free 14-day trial", href: "/products/erpnext/trial" },
         { title: "Get started", href: "/products/erpnext/get-started" },

@@ -27,6 +27,7 @@ export function buildIndex(): Entry[] {
   for (const [t, d] of glossary) e.push({ title: t, href: "/resources/glossary", text: d, kind: "Glossary" });
   e.push({ title: "Which modules do you need?", href: "/resources/find-modules", text: "A one-minute guide to which ERPNext modules to start with.", kind: "Guide" });
   e.push({ title: "Free 14-day trial", href: "/products/erpnext/trial", text: "Try ERPNext on Frappe Cloud for 14 days.", kind: "Trial" });
+  e.push({ title: "How ERPNext fits together", href: "/products/erpnext/flow", text: "The document flow: how a lead becomes a sale, how purchases, production, projects and accounts connect.", kind: "Guide" });
   e.push({ title: "What ERPNext costs", href: "/products/erpnext/cost", text: "Hosting and implementation explained.", kind: "Cost" });
   return e;
 }
