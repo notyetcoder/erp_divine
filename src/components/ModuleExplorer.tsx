@@ -314,6 +314,9 @@ export default function ModuleExplorer({ modules, groups, initial = "selling" }:
               <span className="font-semibold text-ink">Covers: </span>
               {m.covers.join(" · ")}
             </p>
+            <Link href="/products/erpnext/flow" data-track="explorer_flow" className="inline-flex items-center gap-1 font-semibold text-link hover:underline">
+              See how the documents flow between modules <ArrowRight size={13} aria-hidden="true" />
+            </Link>
             {picked.length >= NUDGE_AFTER && (
               <Link href="/resources/find-modules" data-track="explorer_guide" className="inline-flex items-center gap-1 font-semibold text-link hover:underline">
                 Not sure which you need? Take the one-minute guide <ArrowRight size={13} aria-hidden="true" />

@@ -5,7 +5,7 @@ import { products, allPaths, docsHref } from "@/lib/docs";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const fixed = ["", "/products", "/products/erpnext", "/products/erpnext/modules", "/products/erpnext/industries", "/products/erpnext/india", "/products/erpnext/compare",
-    "/products/erpnext/cost", "/products/erpnext/trial", "/products/erpnext/get-started", "/products/erpnext/videos", "/demo", "/services", "/process", "/process/checklist",
+    "/products/erpnext/flow", "/products/erpnext/cost", "/products/erpnext/trial", "/products/erpnext/get-started", "/products/erpnext/videos", "/demo", "/services", "/process", "/process/checklist",
     "/resources", "/resources/find-modules", "/resources/guides", "/resources/glossary", "/resources/checklists", "/resources/videos", "/about", "/contact", "/legal"];
   // docs library: the dashboard, the three libraries and their top-level sections are listed.
   // Individual pages join the sitemap only when NEXT_PUBLIC_DOCS_INDEXABLE is "true".
