@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getSupabase } from "@/lib/supabase";
+import { saveEnquiry } from "@/lib/saveEnquiry";
 import { sendEnquiryEmail } from "@/lib/notify";
 
 export const runtime = "nodejs";
@@ -41,20 +41,13 @@ export async function POST(request: Request) {
   let saved = false;
   let emailed = false;
 
-  try {
-    const supabase = getSupabase();
-    const { error } = await supabase.from("contact_submissions").insert({
-      name,
-      email,
-      phone: phone || null,
-      company: company || null,
-      message: message || null,
-    });
-    if (error) console.error("Supabase insert failed:", error.message);
-    else saved = true;
-  } catch (err) {
-    console.error("Supabase error:", err);
-  }
+  saved = await saveEnquiry({
+    name,
+    email,
+    phone: phone || null,
+    company: company || null,
+    message: message || null,
+  });
 
   try {
     emailed = await sendEnquiryEmail({ name, email, phone, company, message });
