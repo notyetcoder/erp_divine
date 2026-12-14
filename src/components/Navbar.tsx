@@ -8,6 +8,7 @@ import { navLinks, site } from "@/lib/site";
 import { links } from "@/lib/links";
 import { moduleHref } from "@/lib/util";
 import ThemeToggle from "@/components/ThemeToggle";
+import Logo from "@/components/Logo";
 
 const erpnextLinks = [
   { href: "/products/erpnext", label: "Overview" },
@@ -54,7 +55,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
     };
   }, [menu]);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`));
   const productsActive = pathname.startsWith("/products");
 
   return (
@@ -63,12 +64,25 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
         scrolled ? "border-line shadow-soft" : "border-transparent"
       }`}
     >
-      <nav className="container-page flex h-16 items-center justify-between gap-8" aria-label="Main">
-        <Link href="/" className="shrink-0 whitespace-nowrap font-display text-lg font-semibold tracking-tight text-ink">
-          {site.name}
+      <nav className="container-page flex h-16 items-center justify-between gap-4 xl:gap-8" aria-label="Main">
+        <Link
+          href="/"
+          aria-label={`${site.name}, home`}
+          title="Home"
+          className="-ml-2 shrink-0 rounded-xl px-2 py-1.5 transition-colors hover:bg-surface"
+        >
+          <span className="hidden xl:block"><Logo tagline /></span>
+          <span className="xl:hidden"><Logo /></span>
         </Link>
 
-        <div className="hidden items-center gap-6 whitespace-nowrap lg:flex">
+        <div className="hidden items-center gap-4 whitespace-nowrap lg:flex xl:gap-6">
+          <Link
+            href="/"
+            aria-current={pathname === "/" ? "page" : undefined}
+            className={`hidden text-sm font-medium transition-colors duration-200 hover:text-link xl:block ${pathname === "/" ? "text-link" : "text-muted"}`}
+          >
+            Home
+          </Link>
           <div ref={menuRef}>
             <button
               type="button"
@@ -153,7 +167,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
       {open && (
         <div id="mobile-menu" className="max-h-[80vh] overflow-y-auto border-t border-line bg-page lg:hidden">
           <ul className="container-page flex flex-col py-2">
-            {[{ href: "/products", label: "Products" }, { href: "/products/erpnext/modules", label: "ERPNext modules" }, ...navLinks, { href: "/search", label: "Search" }, { href: "/contact", label: "Contact" }].map((link) => (
+            {[{ href: "/", label: "Home" }, { href: "/products", label: "Products" }, { href: "/products/erpnext/modules", label: "ERPNext modules" }, ...navLinks, { href: "/search", label: "Search" }, { href: "/contact", label: "Contact" }].map((link) => (
               <li key={link.href}>
                 <Link href={link.href} aria-current={isActive(link.href) ? "page" : undefined} className={`block py-3 text-base font-medium ${isActive(link.href) ? "text-link" : "text-ink"}`}>{link.label}</Link>
               </li>

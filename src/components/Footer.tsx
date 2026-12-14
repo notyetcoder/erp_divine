@@ -5,6 +5,7 @@ import { modules } from "@/lib/modules";
 import { apps } from "@/lib/apps";
 import { moduleHref } from "@/lib/util";
 import HelperLink from "@/components/HelperLink";
+import Logo from "@/components/Logo";
 
 const col = "text-sm text-muted transition-colors hover:text-link";
 
@@ -13,8 +14,8 @@ export default function Footer() {
     <footer className="border-t border-line bg-surface">
       <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-3">
-          <p className="font-display text-lg font-semibold text-ink">{site.name}</p>
-          <p className="mt-1 text-muted">You run the business. We handle the software and the implementation.</p>
+          <Link href="/" aria-label={`${site.name}, home`} className="inline-block"><Logo tagline /></Link>
+          <p className="mt-3 text-muted">You run the business. We handle the software and the implementation.</p>
           <a href={`mailto:${site.email}`} className="mt-3 inline-block text-sm text-muted transition-colors hover:text-link">{site.email}</a>
           <div className="mt-4 flex flex-col items-start gap-2 text-sm">
             <a href={links.trial} target="_blank" rel="noopener noreferrer" className="font-semibold text-link hover:underline">Start a free 14-day trial</a>

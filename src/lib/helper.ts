@@ -62,7 +62,7 @@ export const basics: Basic[] = [
     id: "what",
     label: "What is ERPNext?",
     answer:
-      "ERPNext is free, open-source business software. It brings accounts, selling, buying, stock, manufacturing, people and customers into one system, so everyone works from the same numbers.",
+      "ERPNext is the business software we set up for you. It brings accounts, selling, buying, stock, manufacturing, people and customers into one system, so everyone works from the same numbers. It is open source, so there is no licence fee.",
     links: [
       { label: "About ERPNext", href: "/products/erpnext" },
       { label: "See every module", href: "/products/erpnext/modules" },
@@ -72,7 +72,7 @@ export const basics: Basic[] = [
     id: "fit",
     label: "Is it right for my business?",
     answer:
-      "It suits small and growing manufacturing and trading businesses that run on diaries and scattered sheets. If another system would suit you better, we will say so.",
+      "We set up ERPNext for small and growing manufacturing and trading businesses that run on diaries and scattered sheets. If another system would suit you better, we will tell you honestly.",
     links: [
       { label: "One-minute guide", href: "/resources/find-modules" },
       { label: "Spreadsheet or ERP?", href: "/resources/guides/spreadsheet-or-erp" },
@@ -82,22 +82,22 @@ export const basics: Basic[] = [
     id: "cost",
     label: "What does it cost?",
     answer:
-      "The software has no licence fee. The cost is two separate things: hosting, which you pay to Frappe Cloud or your own provider, and implementation, which you pay to the team that sets it up. We write down what will be done and what it costs before anything starts.",
+      "The software has no licence fee. You pay for two things: hosting, and our work to set it up and support you. Before anything starts, we write down what will be done and what it costs, so there are no surprises.",
     links: [{ label: "How the cost works", href: "/products/erpnext/cost" }],
   },
   {
     id: "time",
     label: "How long does it take?",
     answer:
-      "It depends on how many parts of the business are included and how ready your data is. After a first conversation we agree a plan with you, and we will not promise a date we cannot keep.",
+      "It depends on how many parts of your business are included and how ready your data is. After a first conversation we agree a plan together, and we will not promise a date we cannot keep.",
     links: [{ label: "How we work, phase by phase", href: "/process" }],
   },
   {
     id: "trial",
     label: "Can I try it first?",
     answer:
-      "Yes. Frappe offers a free 14-day ERPNext trial on Frappe Cloud. You sign up with Frappe, and we are not involved. Click around, then talk to us when you want it set up properly for your business.",
-    links: [{ label: "About the free trial", href: "/products/erpnext/trial" }],
+      "Yes. You can try ERPNext free for 14 days. If you like it, or you want help making sense of it, just ask us. We will set it up properly for your business. The trial itself runs on ERPNext’s own cloud service.",
+    links: [{ label: "Start the free 14-day trial", href: "/products/erpnext/trial" }],
   },
 ];
 
