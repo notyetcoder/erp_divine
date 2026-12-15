@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { logoMark } from "@/lib/logoMark";
 
 export const alt = "Divine ERP Solutions: ERPNext implementation for small and growing businesses";
 export const size = { width: 1200, height: 630 };
@@ -20,27 +21,15 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div
-            style={{
-              width: 56,
-              height: 56,
-              borderRadius: 14,
-              background: "#2B77CC",
-              color: "#fff",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 34,
-              fontWeight: 700,
-            }}
-          >
-            D
-          </div>
+          <svg width="84" height="57" viewBox={logoMark.viewBox}>
+            <path d={logoMark.gold} fill="#fabf2b" />
+            <path d={logoMark.navy} fill="#002a7a" />
+          </svg>
           <div style={{ fontSize: 34, fontWeight: 700 }}>Divine ERP Solutions</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2 }}>
-            ERPNext implementation for clear, simple operations
+            From diaries and sheets to one clear system.
           </div>
           <div style={{ fontSize: 32, color: "#5F6E83" }}>
             An independent service for small and growing businesses

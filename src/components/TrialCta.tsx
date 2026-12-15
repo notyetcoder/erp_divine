@@ -3,7 +3,7 @@ import { links } from "@/lib/links";
 
 export default function TrialCta({
   href = links.trial,
-  label = "Start a free 14-day trial on Frappe Cloud",
+  label = "Start a free 14-day trial",
   note = true,
   variant = "secondary",
   track = "trial",
@@ -23,7 +23,7 @@ export default function TrialCta({
       </a>
       {note && (
         <p className="mt-2 max-w-sm text-xs leading-relaxed text-muted">
-          Opens Frappe Cloud, which Frappe runs. After the 14 days you choose a Frappe Cloud plan to keep your site.
+          Opens Frappe Cloud, which Frappe runs. After the 14 days you choose a plan to keep your site.
         </p>
       )}
     </div>

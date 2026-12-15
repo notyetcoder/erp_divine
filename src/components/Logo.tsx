@@ -2,11 +2,11 @@ import { logoMark } from "@/lib/logoMark";
 import { site } from "@/lib/site";
 
 /** The mark on its own. The navy part lightens in dark mode so it stays readable. */
-export function LogoMark({ className = "" }: { className?: string }) {
+export function LogoMark({ className = "", onDark = false }: { className?: string; onDark?: boolean }) {
   return (
     <svg viewBox={logoMark.viewBox} className={className} aria-hidden="true" focusable="false">
       <path d={logoMark.gold} className="fill-[#fabf2b]" />
-      <path d={logoMark.navy} className="fill-[#002a7a] dark:fill-[#8db1ff]" />
+      <path d={logoMark.navy} className={onDark ? "fill-[#cfe0ff]" : "fill-[#002a7a] dark:fill-[#8db1ff]"} />
     </svg>
   );
 }

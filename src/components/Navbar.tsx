@@ -127,7 +127,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
                 <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4 text-sm">
                   <span className="text-muted">You run the business. We handle the software and the implementation.</span>
                   <a href={links.trial} target="_blank" rel="noopener noreferrer" data-track="menu_trial" className="inline-flex items-center gap-1.5 font-semibold text-link hover:underline">
-                    Start a free 14-day trial on Frappe Cloud <ExternalLink size={13} aria-hidden="true" />
+                    Start a free 14-day trial <ExternalLink size={13} aria-hidden="true" />
                   </a>
                 </div>
               </div>
