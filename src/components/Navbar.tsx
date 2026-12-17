@@ -79,7 +79,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
           <Link
             href="/"
             aria-current={pathname === "/" ? "page" : undefined}
-            className={`hidden text-sm font-medium transition-colors duration-200 hover:text-link xl:block ${pathname === "/" ? "text-link" : "text-muted"}`}
+            className={`hidden text-sm font-medium transition-colors duration-200 hover:text-link xl:block ${pathname === "/" ? "relative after:absolute after:inset-x-0 after:-bottom-[1.1rem] after:h-0.5 after:rounded-full after:bg-[#fabf2b] text-link" : "text-muted"}`}
           >
             Home
           </Link>
@@ -89,7 +89,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
               aria-expanded={menu}
               aria-controls="products-menu"
               onClick={() => setMenu((v) => !v)}
-              className={`inline-flex items-center gap-1 text-sm font-medium transition-colors hover:text-link ${productsActive || menu ? "text-link" : "text-muted"}`}
+              className={`inline-flex items-center gap-1 text-sm font-medium transition-colors hover:text-link ${productsActive || menu ? "relative after:absolute after:inset-x-0 after:-bottom-[1.1rem] after:h-0.5 after:rounded-full after:bg-[#fabf2b] text-link" : "text-muted"}`}
             >
               Products
               <ChevronDown size={15} aria-hidden="true" className={`transition-transform duration-200 motion-reduce:transition-none ${menu ? "rotate-180" : ""}`} />
@@ -139,7 +139,7 @@ export default function Navbar({ modules, apps }: { modules: MenuItem[]; apps: M
               key={link.href}
               href={link.href}
               aria-current={isActive(link.href) ? "page" : undefined}
-              className={`text-sm font-medium transition-colors duration-200 hover:text-link ${isActive(link.href) ? "text-link" : "text-muted"}`}
+              className={`text-sm font-medium transition-colors duration-200 hover:text-link ${isActive(link.href) ? "relative after:absolute after:inset-x-0 after:-bottom-[1.1rem] after:h-0.5 after:rounded-full after:bg-[#fabf2b] text-link" : "text-muted"}`}
             >
               {link.label}
             </Link>

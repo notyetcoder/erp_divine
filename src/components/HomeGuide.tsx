@@ -13,7 +13,11 @@ export default function HomeGuide({ items }: { items: GuideItem[] }) {
   const [shown, setShown] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setShown(window.scrollY > window.innerHeight * 0.6);
+    const onScroll = () => {
+      const fromBottom = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+      // Past the first screen, and not once the footer has taken over
+      setShown(window.scrollY > window.innerHeight * 0.6 && fromBottom > 420);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     const io = new IntersectionObserver(

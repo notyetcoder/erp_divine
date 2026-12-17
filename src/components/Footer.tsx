@@ -11,7 +11,8 @@ const col = "text-sm text-muted transition-colors hover:text-link";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-line bg-surface">
+    <footer className="bg-surface">
+      <div aria-hidden="true" className="h-0.5 bg-gradient-to-r from-[#fabf2b] via-brand-500 to-[#002a7a]" />
       <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-3">
           <Link href="/" aria-label={`${site.name}, home`} className="inline-block"><Logo tagline /></Link>
