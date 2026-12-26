@@ -1,6 +1,6 @@
 export const site = {
   name: "Divine ERP Solutions",
-  tagline: "Streamline Your Business",
+  tagline: "Less Manual Work. More Business.",
   title: "ERPNext Implementation Service | Divine ERP Solutions",
   description:
     "ERPNext implementation and support for small and growing manufacturing and trading businesses. An independent service: setup, data migration and training.",

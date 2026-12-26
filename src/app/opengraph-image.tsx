@@ -21,9 +21,8 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <svg width="84" height="57" viewBox={logoMark.viewBox}>
-            <path d={logoMark.gold} fill="#fabf2b" />
-            <path d={logoMark.navy} fill="#002a7a" />
+          <svg width="64" height="64" viewBox={logoMark.viewBox}>
+            <path d={logoMark.d} fill="#0d203e" fillRule="evenodd" />
           </svg>
           <div style={{ fontSize: 34, fontWeight: 700 }}>Divine ERP Solutions</div>
         </div>

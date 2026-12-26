@@ -16,6 +16,8 @@ const config: Config = {
         muted: v("muted"),
         link: v("link"),
         deep: "rgb(34 98 171 / <alpha-value>)",
+        navy: { DEFAULT: "#0d203e", soft: "#142d50" },
+        gold: "#f2c14a",
         brand: {
           50: v("b50"),
           100: v("b100"),

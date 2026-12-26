@@ -1,12 +1,16 @@
 import { logoMark } from "@/lib/logoMark";
 import { site } from "@/lib/site";
 
-/** The mark on its own. The navy part lightens in dark mode so it stays readable. */
+/** The mark on its own: navy on a light page, white on a dark one (or always white when onDark). */
 export function LogoMark({ className = "", onDark = false }: { className?: string; onDark?: boolean }) {
   return (
-    <svg viewBox={logoMark.viewBox} className={className} aria-hidden="true" focusable="false">
-      <path d={logoMark.gold} className="fill-[#fabf2b]" />
-      <path d={logoMark.navy} className={onDark ? "fill-[#cfe0ff]" : "fill-[#002a7a] dark:fill-[#8db1ff]"} />
+    <svg
+      viewBox={logoMark.viewBox}
+      className={`${className} ${onDark ? "text-white" : "text-navy dark:text-white"}`}
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d={logoMark.d} fill="currentColor" fillRule="evenodd" />
     </svg>
   );
 }
@@ -15,10 +19,10 @@ export function LogoMark({ className = "", onDark = false }: { className?: strin
 export default function Logo({ tagline = false }: { tagline?: boolean }) {
   return (
     <span className="flex items-center gap-3">
-      <LogoMark className="h-9 w-auto shrink-0" />
+      <LogoMark className="h-9 w-9 shrink-0" />
       <span className="leading-tight">
         <span className="block whitespace-nowrap font-display text-[1.05rem] font-semibold tracking-tight text-ink">{site.name}</span>
-        {tagline && <span className="mt-0.5 block text-[11px] font-medium tracking-wide text-muted">Streamline Your Business</span>}
+        {tagline && <span className="mt-0.5 block whitespace-nowrap text-[11px] font-medium tracking-wide text-muted">Less Manual Work. More Business.</span>}
       </span>
     </span>
   );
