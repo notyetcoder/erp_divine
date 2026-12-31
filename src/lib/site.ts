@@ -9,6 +9,8 @@ export const site = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "erpdivine@gmail.com",
   // Placeholder sections (case studies, team) stay hidden on the live site until this is "true".
   // The 1,000+ docs library pages are index-free by default (they are maps and guides, not articles).
+  // Paste the token from Google Search Console ("HTML tag" method) here, or set it in Vercel
+  googleVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? "",
   docsIndexable: process.env.NEXT_PUBLIC_DOCS_INDEXABLE === "true",
   showPlaceholders: process.env.NEXT_PUBLIC_SHOW_PLACEHOLDERS === "true",
 };

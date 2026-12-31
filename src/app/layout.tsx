@@ -15,7 +15,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.title, template: `%s | ${site.name}` },
   description: site.description,
-  alternates: { canonical: "/" },
+  // "./" means "this page's own address", so every page names itself as the official one
+  alternates: { canonical: "./" },
+  verification: site.googleVerification ? { google: site.googleVerification } : undefined,
   openGraph: {
     title: site.title,
     description: site.description,
@@ -48,6 +50,7 @@ const jsonLd = {
       email: site.email,
       telephone: `+${site.whatsapp}`,
       slogan: site.tagline,
+      logo: `${site.url}/images/logo-512.png`,
     },
     {
       "@type": "ProfessionalService",
@@ -58,6 +61,8 @@ const jsonLd = {
       email: site.email,
       telephone: `+${site.whatsapp}`,
       serviceType: "ERPNext implementation",
+      image: `${site.url}/images/logo-512.png`,
+      areaServed: { "@type": "Country", name: "India" },
       parentOrganization: { "@id": `${site.url}/#organization` },
     },
   ],
